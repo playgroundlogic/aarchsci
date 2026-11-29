@@ -1,6 +1,6 @@
 # viz — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/viz.yaml   Built: 2026.11.27.174113   Builder: 9ab7acd
-# lock-hash: 34f326740dbb   packages: 249
+# Source spec: envs/viz.yaml   Built: 2026.11.29.162940   Builder: c4184f4
+# lock-hash: 3fa595f31ed9   packages: 248
 # Regenerate with: ./builder/build-env.sh viz
 _openmp_mutex 4.5
 aiohappyeyeballs 2.7.1
@@ -35,7 +35,7 @@ font-ttf-ubuntu 0.83
 fontconfig 2.18.4
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
-fonttools 4.68.0
+fonttools 4.69.1
 freetype 2.14.3
 fribidi 1.0.18
 frozenlist 1.8.0
@@ -141,7 +141,6 @@ libsndfile 1.2.2
 libsqlite 3.54.1
 libssh2 1.11.1
 libstdcxx 16.2.0
-libstdcxx-ng 16.2.0
 libsystemd0 262.2
 libtheora 1.2.0
 libtiff 4.7.2

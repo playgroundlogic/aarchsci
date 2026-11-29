@@ -1,6 +1,6 @@
 # earth-observation — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/earth-observation.yaml   Built: 2026.11.28.162323   Builder: 0d1ac7b
-# lock-hash: 756882251f61   packages: 263
+# Source spec: envs/earth-observation.yaml   Built: 2026.11.29.162938   Builder: c4184f4
+# lock-hash: d73dd07590ae   packages: 263
 # Regenerate with: ./builder/build-env.sh earth-observation
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -60,7 +60,7 @@ glog 0.7.1
 google-crc32c 1.9.0
 hdf4 4.2.15
 hdf5 2.2.0
-hypothesis 6.170.23
+hypothesis 6.170.24
 icu 79.1
 idna 3.20
 imageio 2.38.2

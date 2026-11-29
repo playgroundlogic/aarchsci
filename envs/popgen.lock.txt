@@ -1,6 +1,6 @@
 # popgen — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/popgen.yaml   Built: 2026.11.28.162321   Builder: 0d1ac7b
-# lock-hash: 21331e687374   packages: 253
+# Source spec: envs/popgen.yaml   Built: 2026.11.29.162939   Builder: c4184f4
+# lock-hash: 7e911c500eaa   packages: 253
 # Regenerate with: ./builder/build-env.sh popgen
 _openmp_mutex 4.5
 apricot-select 0.6.1
@@ -53,7 +53,7 @@ font-ttf-ubuntu 0.83
 fontconfig 2.18.4
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
-fonttools 4.68.0
+fonttools 4.69.1
 formulaic 1.2.2
 freetype 2.14.3
 fribidi 1.0.18
@@ -140,7 +140,7 @@ libsystemd 262.2
 libsystemd0 262.2
 libthrift 0.25.0
 libtiff 4.7.2
-libtorch 2.14.1
+libtorch 2.15.0
 libutf8proc 2.12.0
 libuuid 2.42.4
 libuv 1.52.1
@@ -203,7 +203,7 @@ python 3.14.10
 python-dateutil 4.0.0
 python-tzdata 2026.6
 python_abi 3.14
-pytorch 2.14.1
+pytorch 2.15.0
 pyyaml 6.0.3
 qhull 2020.2
 re2 2025.11.05

@@ -1,6 +1,6 @@
 # geo-ml — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/geo-ml.yaml   Built: 2026.11.28.162320   Builder: 0d1ac7b
-# lock-hash: 9622510df7f3   packages: 370
+# Source spec: envs/geo-ml.yaml   Built: 2026.11.29.162940   Builder: c4184f4
+# lock-hash: 47368d9261f2   packages: 370
 # Regenerate with: ./builder/build-env.sh geo-ml
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -87,7 +87,7 @@ font-ttf-ubuntu 0.83
 fontconfig 2.18.4
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
-fonttools 4.68.0
+fonttools 4.69.1
 formulaic 1.2.2
 freetype 2.14.3
 freexl 2.0.0
@@ -107,7 +107,7 @@ h5netcdf 1.8.3
 h5py 3.16.0
 hdf4 4.2.15
 hdf5 1.14.6
-hypothesis 6.170.23
+hypothesis 6.170.24
 icu 78.3
 idna 3.20
 imageio 2.38.2

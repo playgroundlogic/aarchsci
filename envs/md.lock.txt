@@ -1,6 +1,6 @@
 # md — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/md.yaml   Built: 2026.11.28.162321   Builder: 0d1ac7b
-# lock-hash: f03bc8aa4b9d   packages: 250
+# Source spec: envs/md.yaml   Built: 2026.11.29.162942   Builder: c4184f4
+# lock-hash: 3047acedf3de   packages: 250
 # Regenerate with: ./builder/build-env.sh md
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -46,7 +46,7 @@ font-ttf-ubuntu 0.83
 fontconfig 2.18.4
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
-fonttools 4.68.0
+fonttools 4.69.1
 formulaic 1.2.2
 freesasa 2.2.1
 freesasa-python 2.2.1

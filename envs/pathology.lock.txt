@@ -1,6 +1,6 @@
 # pathology — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pathology.yaml   Built: 2026.11.27.173955   Builder: 77a7764
-# lock-hash: 70d0b5541bdc   packages: 215
+# Source spec: envs/pathology.yaml   Built: 2026.11.29.162938   Builder: c4184f4
+# lock-hash: 083d8dd562e4   packages: 215
 # Regenerate with: ./builder/build-env.sh pathology
 _openmp_mutex 4.5
 aom 3.15.3
@@ -49,7 +49,7 @@ font-ttf-ubuntu 0.83
 fontconfig 2.18.4
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
-fonttools 4.68.0
+fonttools 4.69.1
 freetype 2.14.3
 fribidi 1.0.18
 fsspec 2026.9.0
