@@ -1,6 +1,6 @@
 # md — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/md.yaml   Built: 2026.11.29.162942   Builder: c4184f4
-# lock-hash: 3047acedf3de   packages: 250
+# Source spec: envs/md.yaml   Built: 2026.11.30.202848   Builder: 3148411
+# lock-hash: 7d07cc301c35   packages: 250
 # Regenerate with: ./builder/build-env.sh md
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -167,7 +167,7 @@ mrcfile 1.5.4
 msgpack-python 1.2.4
 munkres 1.1.4
 n2p2 2.3.0
-narwhals 2.29.0
+narwhals 2.30.0
 ncurses 6.6
 netcdf-fortran 4.6.4
 netcdf4 1.7.5
@@ -182,7 +182,7 @@ openjpeg 2.5.4
 openmpi 5.0.11
 openssl 3.6.5
 packaging 26.4
-pandas 3.1.1
+pandas 3.1.2
 parmed 4.3.1
 patsy 1.0.3
 pcre2 10.47

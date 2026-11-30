@@ -1,6 +1,6 @@
 # geo-ml — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/geo-ml.yaml   Built: 2026.11.29.162940   Builder: c4184f4
-# lock-hash: 47368d9261f2   packages: 370
+# Source spec: envs/geo-ml.yaml   Built: 2026.11.30.202850   Builder: 3148411
+# lock-hash: 785558468b1b   packages: 370
 # Regenerate with: ./builder/build-env.sh geo-ml
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -107,7 +107,7 @@ h5netcdf 1.8.3
 h5py 3.16.0
 hdf4 4.2.15
 hdf5 1.14.6
-hypothesis 6.170.24
+hypothesis 6.170.26
 icu 78.3
 idna 3.20
 imageio 2.38.2
@@ -236,7 +236,7 @@ multidict 7.2.1
 multipledispatch 1.0.0
 munkres 1.1.4
 muparser 2.3.5
-narwhals 2.29.0
+narwhals 2.30.0
 ncurses 6.6
 netcdf4 1.7.5
 networkx 3.7
@@ -250,7 +250,7 @@ openjpeg 2.5.4
 openssl 3.6.5
 orc 2.3.1
 packaging 26.4
-pandas 3.1.1
+pandas 3.1.2
 param 2.5.0
 parso 0.8.7
 partd 1.4.2
@@ -284,7 +284,7 @@ pyogrio 0.13.0
 pyparsing 3.3.3
 pyproj 3.8.0
 pysal 26.7
-pyshp 3.1.9
+pyshp 3.1.10
 pytest 9.2.0
 python 3.14.10
 python-abi3 3.14
