@@ -1,6 +1,6 @@
 # climate — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/climate.yaml   Built: 2026.11.30.202849   Builder: 3148411
-# lock-hash: ad0e75937371   packages: 279
+# Source spec: envs/climate.yaml   Built: 2026.12.02.044847   Builder: 870a395
+# lock-hash: e03f7405cd9e   packages: 279
 # Regenerate with: ./builder/build-env.sh climate
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -83,7 +83,7 @@ gsl 2.8
 gsw 3.6.23
 hdf4 4.2.15
 hdf5 2.2.0
-hypothesis 6.170.26
+hypothesis 6.170.27
 icu 79.1
 idna 3.20
 importlib-metadata 10.0.0
@@ -112,7 +112,7 @@ libcap 2.78
 libcblas 3.11.0
 libcrc32c 1.1.2
 libcurl 8.23.0
-libdeflate 1.26
+libdeflate 1.27
 libedit 3.1.20260512
 libev 4.33
 libevent 2.1.13
@@ -280,4 +280,4 @@ zict 3.0.0
 zipp 4.1.2
 zlib 1.3.2
 zlib-ng 2.3.3
-zstd 1.5.7
+zstd 1.6.0
