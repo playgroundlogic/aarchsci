@@ -1,12 +1,12 @@
 # r — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/r.yaml   Built: 2026.12.02.044900   Builder: 870a395
-# lock-hash: 1bc3039c3c2a   packages: 325
+# Source spec: envs/r.yaml   Built: 2026.12.03.091931   Builder: f773e30
+# lock-hash: 985dbea16427   packages: 325
 # Regenerate with: ./builder/build-env.sh r
 _openmp_mutex 4.5
 _r-mutex 1.0.1
 aws-c-auth 1.0.0
 aws-c-cal 1.0.0
-aws-c-common 1.0.6
+aws-c-common 1.0.7
 aws-c-compression 1.0.0
 aws-c-event-stream 1.0.0
 aws-c-http 1.0.0
@@ -78,8 +78,8 @@ libev 4.33
 libevent 2.1.13
 libexpat 2.11.0
 libffi 3.7.0
-libfreetype 2.14.3
-libfreetype6 2.14.3
+libfreetype 2.15.0
+libfreetype6 2.15.0
 libgcc 16.2.0
 libgcc-devel_linux-aarch64 16.2.0
 libgcc-ng 16.2.0

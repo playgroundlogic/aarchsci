@@ -1,6 +1,6 @@
 # pic — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pic.yaml   Built: 2026.12.02.044848   Builder: 870a395
-# lock-hash: 5d7507cdae0c   packages: 148
+# Source spec: envs/pic.yaml   Built: 2026.12.03.091804   Builder: f773e30
+# lock-hash: ccc222eda983   packages: 148
 # Regenerate with: ./builder/build-env.sh pic
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -9,10 +9,10 @@ amrex 26.11
 annotated-types 0.8.0
 aws-c-auth 1.0.4
 aws-c-cal 1.0.0
-aws-c-common 1.0.6
+aws-c-common 1.0.7
 aws-c-compression 1.0.0
 aws-c-http 1.2.0
-aws-c-io 1.1.2
+aws-c-io 1.1.3
 aws-c-s3 1.5.2
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
@@ -38,7 +38,7 @@ fontconfig 2.18.4
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
 fonttools 4.69.1
-freetype 2.14.3
+freetype 2.15.0
 fribidi 1.0.18
 gmp 6.3.0
 gmpy2 2.3.2
@@ -65,8 +65,8 @@ libedit 3.1.20260512
 libev 4.33
 libexpat 2.11.0
 libffi 3.7.0
-libfreetype 2.14.3
-libfreetype6 2.14.3
+libfreetype 2.15.0
+libfreetype6 2.15.0
 libgcc 16.2.0
 libgfortran 16.2.0
 libgfortran5 16.2.0
@@ -111,7 +111,7 @@ pcre2 10.49
 periodictable 2.1.0
 picmistandard 0.35.0
 pillow 13.0.0
-pip 26.2.2
+pip 26.3
 pixman 0.46.4
 pthread-stubs 0.4
 pyamrex 26.11

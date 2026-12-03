@@ -1,13 +1,13 @@
 # pointcloud — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pointcloud.yaml   Built: 2026.11.27.173955   Builder: 77a7764
-# lock-hash: f167f26e88bf   packages: 223
+# Source spec: envs/pointcloud.yaml   Built: 2026.12.03.091803   Builder: f773e30
+# lock-hash: ef8e621fbf1a   packages: 223
 # Regenerate with: ./builder/build-env.sh pointcloud
 _openmp_mutex 4.5
 affine 3.0.1
 attrs 26.1.0
 aws-c-auth 1.0.0
 aws-c-cal 1.0.0
-aws-c-common 1.0.6
+aws-c-common 1.0.7
 aws-c-compression 1.0.0
 aws-c-event-stream 1.0.0
 aws-c-http 1.0.0
@@ -36,7 +36,7 @@ click-plugins 1.1.1.2
 cligj 0.7.2
 cpd 0.5.5
 cyrus-sasl 2.1.28
-docutils 0.23
+docutils 0.23.1
 draco 1.5.9
 eigen 5.0.1
 eigen-abi 5.0.1.100
@@ -91,8 +91,8 @@ libev 4.33
 libevent 2.1.13
 libexpat 2.11.0
 libffi 3.7.0
-libfreetype 2.14.3
-libfreetype6 2.14.3
+libfreetype 2.15.0
+libfreetype6 2.15.0
 libgcc 16.2.0
 libgcc-ng 16.2.0
 libgdal-arrow-parquet 3.13.3
@@ -166,7 +166,7 @@ libxml2 2.15.4
 libxml2-16 2.15.4
 libxml2-devel 2.15.4
 libzlib 1.3.2
-llvm-openmp 23.1.6
+llvm-openmp 23.1.7
 lz4-c 1.10.0
 lzo 2.10
 m2r2 2.1.0
@@ -190,7 +190,7 @@ packaging 26.4
 pcre2 10.47
 pdal 2.10.2
 pillow 13.0.0
-pip 26.2.2
+pip 26.3
 proj 9.9.0
 prometheus-cpp 1.3.0
 pthread-stubs 0.4

@@ -1,6 +1,6 @@
 # earth-observation — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/earth-observation.yaml   Built: 2026.12.02.044847   Builder: 870a395
-# lock-hash: d8d7ff5cb616   packages: 263
+# Source spec: envs/earth-observation.yaml   Built: 2026.12.03.091803   Builder: f773e30
+# lock-hash: e1e4fcbd33ea   packages: 263
 # Regenerate with: ./builder/build-env.sh earth-observation
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -8,7 +8,7 @@ affine 3.0.1
 attrs 26.1.0
 aws-c-auth 1.0.0
 aws-c-cal 1.0.0
-aws-c-common 1.0.6
+aws-c-common 1.0.7
 aws-c-compression 1.0.0
 aws-c-event-stream 1.0.0
 aws-c-http 1.0.0
@@ -26,8 +26,8 @@ azure-storage-common-cpp 12.15.0
 azure-storage-files-datalake-cpp 12.17.0
 blosc 1.21.7
 bokeh 3.10.2
-boto3 1.44.16
-botocore 1.44.16
+boto3 1.44.17
+botocore 1.44.17
 bottleneck 1.6.1
 bzip2 1.0.8
 c-ares 1.34.9
@@ -98,8 +98,8 @@ libev 4.33
 libevent 2.1.13
 libexpat 2.11.0
 libffi 3.7.0
-libfreetype 2.14.3
-libfreetype6 2.14.3
+libfreetype 2.15.0
+libfreetype6 2.15.0
 libgcc 16.2.0
 libgcc-ng 16.2.0
 libgdal-core 3.13.3
@@ -177,7 +177,7 @@ pandas 2.3.3
 partd 1.4.2
 pcre2 10.47
 pillow 13.0.0
-pip 26.2.2
+pip 26.3
 pkgconf 3.0.11
 platformdirs 4.14.9
 pluggy 1.7.0

@@ -1,6 +1,6 @@
 # bayes — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/bayes.yaml   Built: 2026.12.02.044850   Builder: 870a395
-# lock-hash: b1765316d236   packages: 146
+# Source spec: envs/bayes.yaml   Built: 2026.12.03.091801   Builder: f773e30
+# lock-hash: 7223488b8606   packages: 146
 # Regenerate with: ./builder/build-env.sh bayes
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -35,7 +35,7 @@ fontconfig 2.18.4
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
 fonttools 4.69.1
-freetype 2.14.3
+freetype 2.15.0
 fribidi 1.0.18
 gcc 15.3.0
 gcc_impl_linux-aarch64 15.3.0
@@ -63,8 +63,8 @@ libcblas 3.11.0
 libdeflate 1.27
 libexpat 2.11.0
 libffi 3.7.0
-libfreetype 2.14.3
-libfreetype6 2.14.3
+libfreetype 2.15.0
+libfreetype6 2.15.0
 libgcc 16.2.0
 libgcc-devel_linux-aarch64 15.3.0
 libgfortran 16.2.0
@@ -105,7 +105,7 @@ packaging 26.4
 pandas 3.1.2
 pcre2 10.49
 pillow 13.0.0
-pip 26.2.2
+pip 26.3
 pixman 0.46.4
 pkgconf 3.0.11
 platformdirs 4.14.9

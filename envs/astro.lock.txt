@@ -1,6 +1,6 @@
 # astro — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/astro.yaml   Built: 2026.12.02.044850   Builder: 870a395
-# lock-hash: e159912334a6   packages: 361
+# Source spec: envs/astro.yaml   Built: 2026.12.03.091927   Builder: f773e30
+# lock-hash: e0703b2f4aae   packages: 361
 # Regenerate with: ./builder/build-env.sh astro
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -27,7 +27,7 @@ asttokens 3.0.2
 attrs 26.1.0
 aws-c-auth 1.0.0
 aws-c-cal 1.0.0
-aws-c-common 1.0.6
+aws-c-common 1.0.7
 aws-c-compression 1.0.0
 aws-c-event-stream 1.0.0
 aws-c-http 1.0.0
@@ -74,7 +74,7 @@ cmyt 2.0.4
 comm 0.2.3
 contourpy 1.4.0
 cpython 3.14.10
-cryptography 50.0.2
+cryptography 51.0.0
 cspice 67
 cycler 0.12.1
 cytoolz 1.2.0
@@ -96,7 +96,7 @@ fontconfig 2.18.4
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
 fonttools 4.69.1
-freetype 2.14.3
+freetype 2.15.0
 freexl 2.0.0
 fribidi 1.0.18
 frozenlist 1.8.0
@@ -170,8 +170,8 @@ libev 4.33
 libevent 2.1.13
 libexpat 2.11.0
 libffi 3.7.0
-libfreetype 2.14.3
-libfreetype6 2.14.3
+libfreetype 2.15.0
+libfreetype6 2.15.0
 libgcc 16.2.0
 libgcc-ng 16.2.0
 libgdal-core 3.13.3
@@ -264,7 +264,7 @@ photutils 3.1.1
 photutils-base 3.1.1
 pillow 13.0.0
 pims 0.7
-pip 26.2.2
+pip 26.3
 pixman 0.46.4
 platformdirs 4.14.9
 proj 9.9.0

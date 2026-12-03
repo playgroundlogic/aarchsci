@@ -1,6 +1,6 @@
 # tomography — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/tomography.yaml   Built: 2026.11.27.174140   Builder: b532d13
-# lock-hash: 31a50926cc65   packages: 88
+# Source spec: envs/tomography.yaml   Built: 2026.12.03.091801   Builder: f773e30
+# lock-hash: ab918b913f09   packages: 88
 # Regenerate with: ./builder/build-env.sh tomography
 _openmp_mutex 4.5
 aom 3.15.3
@@ -30,11 +30,11 @@ libbrotlidec 1.2.1
 libbrotlienc 1.2.1
 libcblas 3.11.0
 libdav1d7 1.5.5
-libdeflate 1.26
+libdeflate 1.27
 libexpat 2.11.0
 libffi 3.7.0
-libfreetype 2.14.3
-libfreetype6 2.14.3
+libfreetype 2.15.0
+libfreetype6 2.15.0
 libgcc 16.2.0
 libgcc-ng 16.2.0
 libgfortran 16.2.0
@@ -69,7 +69,7 @@ openjph 0.33.0
 openssl 3.6.5
 packaging 26.4
 pillow 13.0.0
-pip 26.2.2
+pip 26.3
 pthread-stubs 0.4
 python 3.14.10
 python_abi 3.14
