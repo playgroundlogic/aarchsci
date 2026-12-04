@@ -80,7 +80,7 @@ verification is `Rscript /opt/aarchsci/smoke.R` and it is run the same way.
   - `comp-chem` (214 pkgs — rdkit, openbabel, openmm, mdanalysis, mdtraj, parmed,
     pdbfixer, ase, pyscf, vina, cantera (xtb REMOVED 2026-10-18 — its aarch64 build returns wrong analytic gradients with correct energies, in all seven builds; images before that date contain it); cheminformatics + MD + quantum chemistry
     + docking).
-  - `dft` (232 pkgs — gpaw, siesta, psi4, nwchem, quantum-espresso (qe) + sssp, ase, libxc,
+  - `dft` (231 pkgs — gpaw, siesta, psi4, nwchem, quantum-espresso (qe) + sssp, ase, libxc,
     libvdwxc, elpa, scalapack, fftw, openmpi, mpi4py, spglib, phonopy, pymatgen; plane-wave/
     LCAO density-functional theory plus Gaussian-basis quantum chemistry, MPI-parallel. Run
     in parallel with
@@ -208,7 +208,7 @@ verification is `Rscript /opt/aarchsci/smoke.R` and it is run the same way.
     leave a mean of exactly zero (3.6e-15). flopy is included although only obspy and
     modflow6 were requested: mf6 alone reads and writes its own formats, so the solver is
     near-unusable without it, and flopy is noarch.)
-  - `cp2k` (116 pkgs — cp2k 2026.2 `mpi_openmpi`, openmpi, mpi4py; Gaussian-and-plane-waves
+  - `cp2k` (114 pkgs — cp2k 2026.2 `mpi_openmpi`, openmpi, mpi4py; Gaussian-and-plane-waves
     DFT, ab-initio MD, QM/MM. Closes what GAPS.md had called "the one most worth upstream
     effort" since the first coverage probe: cp2k had NO linux-aarch64 build at all, and
     conda-forge now ships one. ITS OWN ENV rather than part of `dft`, and the obstacle was
