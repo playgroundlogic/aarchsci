@@ -1,6 +1,6 @@
 # r — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/r.yaml   Built: 2026.12.03.091931   Builder: f773e30
-# lock-hash: 985dbea16427   packages: 325
+# Source spec: envs/r.yaml   Built: 2026.12.04.161323   Builder: 271fc65
+# lock-hash: f9c212e86a34   packages: 325
 # Regenerate with: ./builder/build-env.sh r
 _openmp_mutex 4.5
 _r-mutex 1.0.1
@@ -55,7 +55,7 @@ icu 78.3
 json-c 0.18
 kernel-headers_linux-aarch64 6.12.0
 keyutils 1.6.3
-krb5 1.22.2
+krb5 1.22.3
 ld_impl_linux-aarch64 2.46.1
 lerc 4.3.0
 libabseil 20260526.0
@@ -195,7 +195,7 @@ r-future 1.82.0
 r-future.apply 1.21.0
 r-gargle 1.7.0
 r-generics 0.1.4
-r-ggplot2 4.0.4
+r-ggplot2 4.0.5
 r-glmnet 5.0
 r-globals 0.20.0
 r-glue 1.8.1
@@ -255,7 +255,7 @@ r-randomforest 4.7_1.2
 r-rappdirs 0.3.4
 r-rcolorbrewer 1.1_3
 r-rcpp 1.1.2
-r-rcppeigen 0.3.4.0.2
+r-rcppeigen 0.5.0.1_1
 r-readr 2.2.0
 r-readxl 1.6.0
 r-recipes 1.4.0

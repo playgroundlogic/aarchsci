@@ -1,6 +1,6 @@
 # psi4 — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/psi4.yaml   Built: 2026.12.03.092120   Builder: f773e30
-# lock-hash: 6ddbc2b3cab6   packages: 84
+# Source spec: envs/psi4.yaml   Built: 2026.12.04.161530   Builder: 271fc65
+# lock-hash: 49e6b4caddc1   packages: 84
 # Regenerate with: ./builder/build-env.sh psi4
 _openmp_mutex 4.5
 annotated-types 0.8.0
@@ -19,7 +19,7 @@ hdf5 1.14.6
 icu 79.1
 integratorxx 1.0.0
 keyutils 1.6.3
-krb5 1.22.2
+krb5 1.22.3
 ld_impl_linux-aarch64 2.46.1
 libaec 1.1.8
 libblas 3.11.0
@@ -68,7 +68,7 @@ py-cpuinfo 9.0.0
 pybind11-abi 11
 pydantic 2.14.4
 pydantic-core 2.50.5
-pydantic-settings 2.16.3
+pydantic-settings 2.16.4
 python 3.14.10
 python-dotenv 1.2.4
 python_abi 3.14

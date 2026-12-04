@@ -1,6 +1,6 @@
 # optimization — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/optimization.yaml   Built: 2026.12.03.091801   Builder: f773e30
-# lock-hash: 43d612ce9cba   packages: 64
+# Source spec: envs/optimization.yaml   Built: 2026.12.04.161327   Builder: 271fc65
+# lock-hash: 0b0c8b48fcb1   packages: 64
 # Regenerate with: ./builder/build-env.sh optimization
 _openmp_mutex 4.5
 ampl-asl 1.0.0
@@ -13,7 +13,7 @@ coin-or-osi 0.108.12
 coin-or-utils 2.11.13
 gmp 6.3.0
 highs 1.16.1
-highspy 1.16.0
+highspy 1.16.1
 icu 79.1
 ipopt 3.14.19
 ld_impl_linux-aarch64 2.46.1

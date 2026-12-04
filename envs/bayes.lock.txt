@@ -1,6 +1,6 @@
 # bayes — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/bayes.yaml   Built: 2026.12.03.091801   Builder: f773e30
-# lock-hash: 7223488b8606   packages: 146
+# Source spec: envs/bayes.yaml   Built: 2026.12.04.161441   Builder: 271fc65
+# lock-hash: ad39efea0cc3   packages: 146
 # Regenerate with: ./builder/build-env.sh bayes
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -44,9 +44,9 @@ graphite2 1.3.15
 gxx 15.3.0
 gxx_impl_linux-aarch64 15.3.0
 gxx_linux-aarch64 15.3.0
-hypothesis 6.170.27
+hypothesis 6.170.28
 icu 79.1
-idna 3.20
+idna 3.21
 iniconfig 2.3.1
 kernel-headers_linux-aarch64 4.18.0
 kiwisolver 1.5.1
