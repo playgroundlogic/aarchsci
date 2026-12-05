@@ -1,6 +1,6 @@
 # neuroimaging — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/neuroimaging.yaml   Built: 2026.12.04.161327   Builder: 271fc65
-# lock-hash: a00550d4164e   packages: 274
+# Source spec: envs/neuroimaging.yaml   Built: 2026.12.05.163644   Builder: 110c815
+# lock-hash: eaa24bbb0983   packages: 272
 # Regenerate with: ./builder/build-env.sh neuroimaging
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -17,7 +17,7 @@ aws-c-event-stream 1.0.0
 aws-c-http 1.2.0
 aws-c-io 1.1.4
 aws-c-mqtt 1.0.0
-aws-c-s3 1.5.2
+aws-c-s3 1.5.3
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
 aws-crt-cpp 0.43.9
@@ -52,7 +52,7 @@ dipy 1.12.1
 docutils 0.22.4
 etelemetry 0.3.1
 exceptiongroup 1.3.2
-filelock 4.3.2
+filelock 4.3.3
 font-ttf-dejavu-sans-mono 2.37
 font-ttf-inconsolata 3.000
 font-ttf-source-code-pro 2.038
@@ -133,7 +133,7 @@ libharfbuzz 15.2.0
 libiconv 1.18
 libjpeg-turbo 3.2.1
 liblapack 3.11.0
-liblzma 5.8.3
+liblzma 5.8.5
 libmpdec 4.0.0
 libnanoarrow 0.9.0
 libnghttp2 1.71.0
@@ -142,7 +142,6 @@ libopengl 1.7.0
 libopentelemetry-cpp 1.30.0
 libopentelemetry-cpp-headers 1.30.0
 libparquet 26.0.1
-libpkgconf 3.0.11
 libpng 1.6.59
 libprotobuf 7.35.1
 libpsl 0.23.1
@@ -194,7 +193,6 @@ pcre2 10.49
 pillow 13.0.0
 pip 26.3
 pixman 0.46.4
-pkgconf 3.0.11
 platformdirs 4.14.9
 pluggy 1.7.0
 polars 2.2.0

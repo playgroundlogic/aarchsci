@@ -1,11 +1,11 @@
 # pic — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pic.yaml   Built: 2026.12.04.161323   Builder: 271fc65
-# lock-hash: 4bd0b95a754c   packages: 148
+# Source spec: envs/pic.yaml   Built: 2026.12.05.163421   Builder: 110c815
+# lock-hash: 4346f0537098   packages: 148
 # Regenerate with: ./builder/build-env.sh pic
 _openmp_mutex 4.5
 _python_abi3_support 1.0
 adios2 2.12.1
-amrex 26.11
+amrex 26.12
 annotated-types 0.8.0
 aws-c-auth 1.0.4
 aws-c-cal 1.0.0
@@ -13,7 +13,7 @@ aws-c-common 1.0.7
 aws-c-compression 1.0.0
 aws-c-http 1.2.0
 aws-c-io 1.1.4
-aws-c-s3 1.5.2
+aws-c-s3 1.5.3
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
 blaspp 2025.05.28
@@ -77,7 +77,7 @@ libiconv 1.18
 libjpeg-turbo 3.2.1
 liblapack 3.11.0
 liblapacke 3.11.0
-liblzma 5.8.3
+liblzma 5.8.5
 libmpdec 4.0.0
 libnghttp2 1.71.0
 libopenblas 0.3.34
@@ -114,7 +114,7 @@ pillow 13.0.0
 pip 26.3
 pixman 0.46.4
 pthread-stubs 0.4
-pyamrex 26.11
+pyamrex 26.12
 pybind11-abi 12
 pydantic 2.14.4
 pydantic-core 2.50.5
@@ -137,7 +137,7 @@ typing-inspection 0.4.5
 typing_extensions 4.16.0
 tzdata 2026e
 unyt 3.2.0
-warpx 26.11
+warpx 26.12
 xorg-libice 1.1.2
 xorg-libsm 1.2.6
 xorg-libx11 1.8.14

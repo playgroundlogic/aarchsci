@@ -1,6 +1,6 @@
 # popgen — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/popgen.yaml   Built: 2026.12.04.161527   Builder: 271fc65
-# lock-hash: ae6a3998836b   packages: 253
+# Source spec: envs/popgen.yaml   Built: 2026.12.05.163420   Builder: 110c815
+# lock-hash: bde585660bf2   packages: 253
 # Regenerate with: ./builder/build-env.sh popgen
 _openmp_mutex 4.5
 apricot-select 0.6.1
@@ -13,7 +13,7 @@ aws-c-event-stream 1.0.0
 aws-c-http 1.2.0
 aws-c-io 1.1.4
 aws-c-mqtt 1.0.0
-aws-c-s3 1.5.2
+aws-c-s3 1.5.3
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
 aws-crt-cpp 0.43.9
@@ -44,7 +44,7 @@ demes 0.2.3
 distributed 2026.11.0
 donfig 0.8.1.post1
 exceptiongroup 1.3.2
-filelock 4.3.2
+filelock 4.3.3
 fmt 12.1.0
 font-ttf-dejavu-sans-mono 2.37
 font-ttf-inconsolata 3.000
@@ -62,7 +62,7 @@ gflags 2.3.1
 glog 0.7.1
 gmp 6.3.0
 gmpy2 2.3.2
-google-crc32c 1.9.0
+google-crc32c 1.9.1
 graphite2 1.3.15
 gsl 2.8
 h5py 3.16.0
@@ -118,7 +118,7 @@ libharfbuzz 15.2.0
 libiconv 1.18
 libjpeg-turbo 3.2.1
 liblapack 3.11.0
-liblzma 5.8.3
+liblzma 5.8.5
 libmpdec 4.0.0
 libnanoarrow 0.9.0
 libnghttp2 1.71.0

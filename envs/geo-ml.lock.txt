@@ -1,6 +1,6 @@
 # geo-ml — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/geo-ml.yaml   Built: 2026.12.04.161323   Builder: 271fc65
-# lock-hash: ac1907fafb58   packages: 370
+# Source spec: envs/geo-ml.yaml   Built: 2026.12.05.163420   Builder: 110c815
+# lock-hash: f6e405410910   packages: 368
 # Regenerate with: ./builder/build-env.sh geo-ml
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -178,7 +178,7 @@ libkml 1.3.0
 liblapack 3.11.0
 liblapacke 3.11.0
 liblightgbm 4.7.0
-liblzma 5.8.3
+liblzma 5.8.5
 libmpdec 4.0.0
 libnanoarrow 0.9.0
 libnetcdf 4.10.1
@@ -188,7 +188,6 @@ libopenblas 0.3.34
 libopentelemetry-cpp 1.30.0
 libopentelemetry-cpp-headers 1.30.0
 libparquet 26.0.1
-libpkgconf 3.0.11
 libpng 1.6.59
 libprotobuf 7.35.1
 libpsl 0.23.1
@@ -261,7 +260,6 @@ pillow 13.0.0
 pint 0.26.2
 pip 26.3
 pixman 0.46.4
-pkgconf 3.0.11
 platformdirs 4.14.9
 pluggy 1.7.0
 pointpats 2.6.0
@@ -352,10 +350,10 @@ versioneer 0.29
 wcwidth 0.9.6
 widgetsnbextension 4.0.16
 wrapt 2.5.2
-xarray 2026.9.0
+xarray 2026.12.0
 xerces-c 3.3.0
 xgboost 3.4.2
-xmltodict 1.0.5
+xmltodict 1.0.6
 xorg-libice 1.1.2
 xorg-libsm 1.2.6
 xorg-libx11 1.8.14

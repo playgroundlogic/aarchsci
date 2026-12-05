@@ -1,6 +1,6 @@
 # hep — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/hep.yaml   Built: 2026.12.04.161609   Builder: 271fc65
-# lock-hash: ca550bbed985   packages: 353
+# Source spec: envs/hep.yaml   Built: 2026.12.05.163423   Builder: 110c815
+# lock-hash: 5452e7b8484e   packages: 353
 # Regenerate with: ./builder/build-env.sh hep
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -23,7 +23,7 @@ aws-c-common 1.0.7
 aws-c-compression 1.0.0
 aws-c-http 1.2.0
 aws-c-io 1.1.4
-aws-c-s3 1.5.2
+aws-c-s3 1.5.3
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
 babel 2.19.0
@@ -160,7 +160,7 @@ libcblas 3.11.0
 libcups 2.3.3
 libcurl 8.23.0
 libdeflate 1.26
-libdrm 2.4.129
+libdrm 2.4.134
 libedit 3.1.20260512
 libegl 1.7.0
 libegl-devel 1.7.0
@@ -192,7 +192,7 @@ libiconv 1.18
 libjpeg-turbo 3.2.1
 liblapack 3.11.0
 libllvm20 20.1.8
-liblzma 5.8.3
+liblzma 5.8.5
 libmpdec 4.0.0
 libnghttp2 1.71.0
 libnsl 2.0.1

@@ -1,6 +1,6 @@
 # gw — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/gw.yaml   Built: 2026.12.04.161325   Builder: 271fc65
-# lock-hash: b36d926ae88c   packages: 234
+# Source spec: envs/gw.yaml   Built: 2026.12.05.163418   Builder: 110c815
+# lock-hash: 48e2117be05c   packages: 234
 # Regenerate with: ./builder/build-env.sh gw
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -18,7 +18,7 @@ aws-c-common 1.0.7
 aws-c-compression 1.0.0
 aws-c-http 1.2.0
 aws-c-io 1.1.4
-aws-c-s3 1.5.2
+aws-c-s3 1.5.3
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
 bcrypt 5.1.0
@@ -138,7 +138,7 @@ liblalmetaio 4.1.1
 liblalpulsar 8.0.1
 liblalsimulation 7.0.1
 liblapack 3.11.0
-liblzma 5.8.3
+liblzma 5.8.5
 libmetaio 8.5.1
 libmpdec 4.0.0
 libnghttp2 1.71.0
@@ -223,7 +223,7 @@ typing_extensions 4.16.0
 tzdata 2026e
 tzlocal 5.4.5
 urllib3 2.8.0
-xarray 2026.9.0
+xarray 2026.12.0
 xarray-einstats 0.11.0
 xorg-libice 1.1.2
 xorg-libsm 1.2.6

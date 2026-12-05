@@ -1,6 +1,6 @@
 # single-cell — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/single-cell.yaml   Built: 2026.12.04.161324   Builder: 271fc65
-# lock-hash: f58be0c8fffb   packages: 543
+# Source spec: envs/single-cell.yaml   Built: 2026.12.05.163610   Builder: 110c815
+# lock-hash: ba6d1a88ad58   packages: 541
 # Regenerate with: ./builder/build-env.sh single-cell
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -8,7 +8,7 @@ _r-mutex 1.0.1
 aiohappyeyeballs 2.7.1
 aiohttp 3.14.5
 aiosignal 1.4.0
-anndata 0.13.4
+anndata 0.13.5
 annotated-types 0.8.0
 annsel 0.1.2
 aom 3.15.3
@@ -71,7 +71,7 @@ docrep 0.3.2
 donfig 0.8.1.post1
 exceptiongroup 1.3.2
 fast-array-utils 1.6.0
-filelock 4.3.2
+filelock 4.3.3
 fmt 12.1.0
 folium 1.0.0
 font-ttf-dejavu-sans-mono 2.37
@@ -100,7 +100,7 @@ glog 0.7.1
 glpk 5.0
 gmp 6.3.0
 gmpy2 2.3.2
-google-crc32c 1.9.0
+google-crc32c 1.9.1
 graphite2 1.3.15
 gsl 2.7
 gxx_impl_linux-aarch64 16.2.0
@@ -179,7 +179,7 @@ libjxl 0.11.2
 libkml 1.3.0
 liblapack 3.11.0
 libleidenalg 0.13.0
-liblzma 5.8.3
+liblzma 5.8.5
 libmpdec 4.0.0
 libnanoarrow 0.9.0
 libnghttp2 1.71.0
@@ -189,7 +189,6 @@ libopentelemetry-cpp 1.30.0
 libopentelemetry-cpp-headers 1.30.0
 libpango 1.58.2
 libparquet 26.0.1
-libpkgconf 3.0.11
 libpng 1.6.59
 libprotobuf 7.35.1
 libpsl 0.23.1
@@ -276,7 +275,6 @@ pillow 13.0.0
 pims 0.7
 pip 26.3
 pixman 0.46.4
-pkgconf 3.0.11
 platformdirs 4.14.9
 pluggy 1.7.0
 pooch 1.9.0
@@ -346,7 +344,7 @@ r-fitdistrplus 1.2_6
 r-fnn 1.1.4.1
 r-fontawesome 0.5.3
 r-fs 2.1.0
-r-future 1.82.0
+r-future 1.83.0
 r-future.apply 1.21.0
 r-generics 0.1.4
 r-ggplot2 4.0.5
@@ -424,7 +422,7 @@ r-rocr 1.0_12
 r-rprojroot 2.1.1
 r-rspectra 0.16_2
 r-rtsne 0.17
-r-s7 1.0.0
+r-s7 1.0.1
 r-sass 0.5.0
 r-scales 1.4.0
 r-scattermore 1.2
@@ -523,7 +521,7 @@ uriparser 0.9.8
 urllib3 2.8.0
 validators 0.36.0
 wrapt 2.5.2
-xarray 2026.9.0
+xarray 2026.12.0
 xarray-dataclass 3.0.0
 xarray-spatial 0.10.20
 xerces-c 3.3.0

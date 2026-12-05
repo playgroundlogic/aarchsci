@@ -1,6 +1,6 @@
 # quantum — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/quantum.yaml   Built: 2026.12.04.161527   Builder: 271fc65
-# lock-hash: e691f62d2263   packages: 157
+# Source spec: envs/quantum.yaml   Built: 2026.12.05.163534   Builder: 110c815
+# lock-hash: 14b563e22eb9   packages: 157
 # Regenerate with: ./builder/build-env.sh quantum
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -11,7 +11,7 @@ aws-c-common 1.0.7
 aws-c-compression 1.0.0
 aws-c-http 1.2.0
 aws-c-io 1.1.4
-aws-c-s3 1.5.2
+aws-c-s3 1.5.3
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
 brotli 1.2.1
@@ -80,7 +80,7 @@ libharfbuzz 15.2.0
 libiconv 1.18
 libjpeg-turbo 3.2.1
 liblapack 3.11.0
-liblzma 5.8.3
+liblzma 5.8.5
 libmpdec 4.0.0
 libnghttp2 1.71.0
 libopenblas 0.3.34

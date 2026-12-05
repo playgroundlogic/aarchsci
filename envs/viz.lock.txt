@@ -1,6 +1,6 @@
 # viz — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/viz.yaml   Built: 2026.12.04.161323   Builder: 271fc65
-# lock-hash: 98b264a9820a   packages: 248
+# Source spec: envs/viz.yaml   Built: 2026.12.05.163639   Builder: 110c815
+# lock-hash: 6f22858114a7   packages: 248
 # Regenerate with: ./builder/build-env.sh viz
 _openmp_mutex 4.5
 aiohappyeyeballs 2.7.1
@@ -71,7 +71,7 @@ libcurl 8.23.0
 libdav1d7 1.5.5
 libdeflate 1.27
 libdovi 3.4.0
-libdrm 2.4.129
+libdrm 2.4.134
 libedit 3.1.20260512
 libegl 1.7.0
 libegl-devel 1.7.0
@@ -105,7 +105,7 @@ libjxl 0.13.0
 liblapack 3.11.0
 libllvm23 23.1.7
 libllvmspirv23 23.1.2
-liblzma 5.8.3
+liblzma 5.8.5
 libmpdec 4.0.0
 libnetcdf 4.10.1
 libnghttp2 1.71.0
@@ -216,7 +216,7 @@ viskores 1.1.0
 vtk-base 9.7.2
 vtk-io-ffmpeg 9.7.2
 wayland 1.26.0
-wslink 2.6.0
+wslink 2.6.1
 x264 1!164.3095
 x265 3.5
 xcb-util 0.4.1

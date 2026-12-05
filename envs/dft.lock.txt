@@ -1,6 +1,6 @@
 # dft — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/dft.yaml   Built: 2026.12.04.161621   Builder: 271fc65
-# lock-hash: f1fd7ec143ea   packages: 231
+# Source spec: envs/dft.yaml   Built: 2026.12.05.163425   Builder: 110c815
+# lock-hash: 4e08410302bc   packages: 231
 # Regenerate with: ./builder/build-env.sh dft
 _openmp_mutex 4.5
 ase 3.30.0
@@ -10,7 +10,7 @@ aws-c-common 1.0.7
 aws-c-compression 1.0.0
 aws-c-http 1.2.0
 aws-c-io 1.1.4
-aws-c-s3 1.5.2
+aws-c-s3 1.5.3
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
 bibtexparser 2.1.0
@@ -105,7 +105,7 @@ libint 2.14.1
 libint-fortran 2.14.1
 libjpeg-turbo 3.2.1
 liblapack 3.11.0
-liblzma 5.8.3
+liblzma 5.8.5
 libmpdec 4.0.0
 libnetcdf 4.10.1
 libnghttp2 1.71.0
