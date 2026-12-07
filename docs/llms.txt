@@ -61,13 +61,13 @@ verification is `Rscript /opt/aarchsci/smoke.R` and it is run the same way.
 
 - Direct pull: `docker pull quay.io/aarchsci/<env>:latest`
 - Available envs (all native arm64, verified, signed, public):
-  - `geospatial` (110 pkgs — gdal, proj, geos, rasterio, fiona, shapely, pyproj,
+  - `geospatial` (108 pkgs — gdal, proj, geos, rasterio, fiona, shapely, pyproj,
     scikit-image, numpy, scipy).
-  - `earth-observation` (261 pkgs — geospatial base + xarray, dask, rioxarray,
+  - `earth-observation` (259 pkgs — geospatial base + xarray, dask, rioxarray,
     stackstac, pystac-client, odc-stac, netcdf4, zarr).
-  - `geo-ml` (368 pkgs — geospatial base + scikit-learn, xgboost, lightgbm,
+  - `geo-ml` (364 pkgs — geospatial base + scikit-learn, xgboost, lightgbm,
     geopandas, pysal, statsmodels, datashader; CPU ML on geo/tabular data).
-  - `climate` (277 pkgs — xarray/dask + cartopy, cfgrib, eccodes, metpy, xesmf,
+  - `climate` (276 pkgs — xarray/dask + cartopy, cfgrib, eccodes, metpy, xesmf,
     esmpy, netcdf4, zarr, cdo, nco, gsw; atmospheric/climate analysis with GRIB +
     regridding, plus ocean thermodynamics. cdo and nco are the netCDF/GRIB command-line
     operators — the CLI complement to the Python stack; both are serial/OpenMP with no
@@ -98,7 +98,7 @@ verification is `Rscript /opt/aarchsci/smoke.R` and it is run the same way.
     is `gmx_mpi`, not `gmx`, and conda-forge builds it `ARM_NEON_ASIMD`, so it uses NEON
     and leaves SVE/SVE2 idle on Graviton 3+. `pmemd` is not included — paid Amber
     licence only).
-  - `r` (325 pkgs — R 4.5.3 + tidyverse, data.table, arrow, sf, terra, glmnet,
+  - `r` (324 pkgs — R 4.5.3 + tidyverse, data.table, arrow, sf, terra, glmnet,
     randomForest, caret, knitr/rmarkdown with pandoc, ragg, Rcpp; the catalog's first
     non-Python env, so its verification is `Rscript /opt/aarchsci/smoke.R`. Pinned to
     the R 4.5 line on purpose: r-base reaches 4.6.1 on arm64 but ZERO of conda-forge's
@@ -108,7 +108,7 @@ verification is `Rscript /opt/aarchsci/smoke.R` and it is run the same way.
     headless scientific visualisation, software-rendered on CPU. Needs no GPU but DOES
     need a display: conda-forge has no OSMesa and EGL has no device to bind to, so
     rendering goes via GLX against Xvfb, which ships in the image).
-  - `astro` (361 pkgs — astropy, photutils, sunpy, healpy, yt, regions, reproject,
+  - `astro` (359 pkgs — astropy, photutils, sunpy, healpy, yt, regions, reproject,
     specutils, astroquery, rebound; astronomy/astrophysics analysis plus N-body
     gravitational dynamics (rebound is the env's only simulation code — everything else
     reduces data). Verified by a method-discriminating energy-conservation ladder over
@@ -158,7 +158,7 @@ verification is `Rscript /opt/aarchsci/smoke.R` and it is run the same way.
     same problem. Note `scip` is pinned <10.1: pyscipopt 6.2.1 links libscip.so.10.0 while
     declaring `scip >=10.0.0,<11.0a0`, so an unpinned solve installs scip 10.1.0 and
     `import pyscipopt` then fails — an upstream soname/metadata bug, caught by D3.)
-  - `neuroimaging` (272 pkgs — AFNI, DIPY, nibabel, nilearn, nipype, scikit-learn;
+  - `neuroimaging` (270 pkgs — AFNI, DIPY, nibabel, nilearn, nipype, scikit-learn;
     volume-based fMRI, diffusion MRI and structural MRI. In scope for this project rather
     than the bioinformatics sister project because none of these packages are on bioconda at
     all — they are conda-forge only. Verified with no staged or downloaded data: a NIfTI
@@ -342,7 +342,7 @@ verification is `Rscript /opt/aarchsci/smoke.R` and it is run the same way.
     implementations disagreeing with your constant means re-check the constant. NOT in
     scope: dxtbx and reciprocalspaceship have no aarch64 build at latest, so DIALS-style
     diffraction-image processing is out of reach even with cctbx present.)
-  - `popgen` (223 pkgs — msprime 1.4.4, tskit 1.0.3, tszip, demes, pyslim, scikit-allel;
+  - `popgen` (221 pkgs — msprime 1.4.4, tskit 1.0.3, tszip, demes, pyslim, scikit-allel;
     coalescent simulation and population genetics, a domain the catalog could not touch.
     Both compiled headliners have py314 aarch64 builds at current versions. Verification is
     unusually strong because a tree sequence is a CONSERVATION STRUCTURE: dump-to-disk and
