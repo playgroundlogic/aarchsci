@@ -1,6 +1,6 @@
 # r — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/r.yaml   Built: 2026.12.05.163418   Builder: 110c815
-# lock-hash: ef2cbae6aefe   packages: 325
+# Source spec: envs/r.yaml   Built: 2026.12.07.205905   Builder: 584ecd7
+# lock-hash: 32268e39a923   packages: 324
 # Regenerate with: ./builder/build-env.sh r
 _openmp_mutex 4.5
 _r-mutex 1.0.1
@@ -117,7 +117,6 @@ libsqlite 3.54.1
 libssh2 1.11.1
 libstdcxx 16.2.0
 libstdcxx-devel_linux-aarch64 16.2.0
-libstdcxx-ng 16.2.0
 libthrift 0.25.0
 libtiff 4.7.2
 libudunits2 2.2.28
@@ -315,7 +314,7 @@ sysroot_linux-aarch64 2.39
 tk 8.6.13
 tktable 2.10
 tzdata 2026e
-uriparser 0.9.8
+uriparser 1.0.3
 xerces-c 3.3.0
 xorg-libice 1.1.2
 xorg-libsm 1.2.6

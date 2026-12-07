@@ -1,6 +1,6 @@
 # viz — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/viz.yaml   Built: 2026.12.06.163613   Builder: a26abf8
-# lock-hash: 7f60fec917f9   packages: 248
+# Source spec: envs/viz.yaml   Built: 2026.12.07.205906   Builder: 584ecd7
+# lock-hash: 933e53d75b36   packages: 248
 # Regenerate with: ./builder/build-env.sh viz
 _openmp_mutex 4.5
 aiohappyeyeballs 2.7.1
@@ -168,7 +168,7 @@ mesa-lavapipe 26.3.1
 mesa-libgallium 26.3.1
 mesa-llvmpipe 26.3.1
 mesalib 26.3.1
-mpg123 1.33.7
+mpg123 1.34.1
 msgpack-python 1.2.4
 multidict 7.2.1
 munkres 1.1.4

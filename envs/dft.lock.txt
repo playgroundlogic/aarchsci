@@ -1,6 +1,6 @@
 # dft — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/dft.yaml   Built: 2026.12.06.163615   Builder: a26abf8
-# lock-hash: 7718de150d9a   packages: 231
+# Source spec: envs/dft.yaml   Built: 2026.12.07.205904   Builder: 584ecd7
+# lock-hash: d9411ad7e996   packages: 231
 # Regenerate with: ./builder/build-env.sh dft
 _openmp_mutex 4.5
 ase 3.30.0
@@ -197,7 +197,7 @@ readline 8.3
 requests 2.34.2
 ruamel.yaml 0.19.1
 ruamel.yaml.clib 0.2.15
-s2n 1.7.14
+s2n 1.7.15
 scalapack 2.2.0
 scipy 1.18.1
 siesta 5.4.2

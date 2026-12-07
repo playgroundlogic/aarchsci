@@ -1,6 +1,6 @@
 # cp2k — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/cp2k.yaml   Built: 2026.12.06.163617   Builder: a26abf8
-# lock-hash: 693adcc62eae   packages: 114
+# Source spec: envs/cp2k.yaml   Built: 2026.12.07.205907   Builder: 584ecd7
+# lock-hash: c7d233189e6c   packages: 114
 # Regenerate with: ./builder/build-env.sh cp2k
 _openmp_mutex 4.5
 aws-c-auth 1.0.4
@@ -99,7 +99,7 @@ python 3.14.10
 python_abi 3.14
 rdma-core 66.0
 readline 8.3
-s2n 1.7.14
+s2n 1.7.15
 scalapack 2.2.0
 sirius 7.11.1
 sleef 3.9.0

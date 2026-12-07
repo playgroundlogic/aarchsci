@@ -1,6 +1,6 @@
 # geo-ml — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/geo-ml.yaml   Built: 2026.12.06.163615   Builder: a26abf8
-# lock-hash: 7b106693e6e9   packages: 368
+# Source spec: envs/geo-ml.yaml   Built: 2026.12.07.205905   Builder: 584ecd7
+# lock-hash: cc388185ff8f   packages: 364
 # Regenerate with: ./builder/build-env.sh geo-ml
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -107,7 +107,7 @@ h5netcdf 1.8.3
 h5py 3.16.0
 hdf4 4.2.15
 hdf5 1.14.6
-hypothesis 6.170.29
+hypothesis 6.170.32
 icu 78.3
 idna 3.21
 imageio 2.38.2
@@ -136,12 +136,11 @@ lerc 4.3.0
 libabseil 20260817.0
 libaec 1.1.8
 libarchive 3.8.11
-libarrow 26.0.1
-libarrow-acero 26.0.1
-libarrow-compute 26.0.1
-libarrow-dataset 26.0.1
-libarrow-s3 26.0.1
-libarrow-substrait 26.0.1
+libarrow 25.0.1
+libarrow-acero 25.0.1
+libarrow-compute 25.0.1
+libarrow-dataset 25.0.1
+libarrow-substrait 25.0.1
 libblas 3.11.0
 libboost 1.90.0
 libbrotlicommon 1.2.1
@@ -160,7 +159,6 @@ libffi 3.7.0
 libfreetype 2.15.0
 libfreetype6 2.15.0
 libgcc 16.2.0
-libgcc-ng 16.2.0
 libgdal-core 3.13.3
 libgfortran 16.2.0
 libgfortran5 16.2.0
@@ -187,7 +185,7 @@ libnsl 2.0.1
 libopenblas 0.3.34
 libopentelemetry-cpp 1.30.0
 libopentelemetry-cpp-headers 1.30.0
-libparquet 26.0.1
+libparquet 25.0.1
 libpng 1.6.59
 libprotobuf 7.35.1
 libpsl 0.23.1
@@ -201,7 +199,6 @@ libspatialite 5.1.0
 libsqlite 3.54.1
 libssh2 1.11.1
 libstdcxx 16.2.0
-libstdcxx-ng 16.2.0
 libsystemd 262.2
 libsystemd0 262.2
 libthrift 0.25.0
@@ -274,8 +271,8 @@ ptyprocess 0.7.0
 pulp 3.3.2
 pure_eval 0.2.4
 py-xgboost 3.4.2
-pyarrow 26.0.1
-pyarrow-core 26.0.1
+pyarrow 25.0.1
+pyarrow-core 25.0.1
 pyct 0.6.0
 pygments 2.21.0
 pyogrio 0.13.0
@@ -312,7 +309,6 @@ setuptools 84.2.1
 setuptools-scm 10.3.4
 setuptools_scm 10.3.4
 shapely 2.2.0
-simdjson 5.1.1
 simplejson 4.3.0
 six 1.17.0
 snappy 1.3.1
@@ -343,7 +339,7 @@ traitlets 5.16.1
 typing-extensions 4.16.0
 typing_extensions 4.16.0
 tzdata 2026e
-uriparser 0.9.8
+uriparser 1.0.3
 urllib3 2.8.0
 vcs_versioning 2.6.0
 versioneer 0.29
