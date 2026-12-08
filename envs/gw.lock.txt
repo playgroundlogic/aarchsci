@@ -1,6 +1,6 @@
 # gw — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/gw.yaml   Built: 2026.12.07.205904   Builder: 584ecd7
-# lock-hash: 2a3801fc89c8   packages: 234
+# Source spec: envs/gw.yaml   Built: 2026.12.08.194538   Builder: bd17a87
+# lock-hash: e3bc5f4421a4   packages: 234
 # Regenerate with: ./builder/build-env.sh gw
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -145,10 +145,10 @@ libnghttp2 1.71.0
 libopenblas 0.3.34
 libpng 1.6.59
 libpsl 0.23.1
-libpython 3.14.10
+libpython 3.13.18
 libraqm 0.11.0
 libsodium 1.0.22
-libsqlite 3.54.1
+libsqlite 3.55.0
 libssh2 1.11.1
 libstdcxx 16.2.0
 libtiff 4.7.2
@@ -188,7 +188,7 @@ pyjwt 2.15.1
 pykerr 0.2.0
 pynacl 1.6.2
 pyparsing 3.3.3
-python 3.13.15
+python 3.13.18
 python-dateutil 4.0.0
 python-gil 3.13.18
 python-gssapi 1.12.0

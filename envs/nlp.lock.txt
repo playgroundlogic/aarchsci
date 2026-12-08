@@ -1,6 +1,6 @@
 # nlp — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/nlp.yaml   Built: 2026.12.05.163419   Builder: 110c815
-# lock-hash: 5000ed5ac518   packages: 88
+# Source spec: envs/nlp.yaml   Built: 2026.12.08.194359   Builder: bd17a87
+# lock-hash: 45600f0f9eef   packages: 88
 # Regenerate with: ./builder/build-env.sh nlp
 _openmp_mutex 4.5
 annotated-doc 0.0.7
@@ -40,7 +40,7 @@ liblzma 5.8.5
 libmpdec 4.0.0
 libopenblas 0.3.34
 libpython 3.14.10
-libsqlite 3.54.1
+libsqlite 3.55.0
 libstdcxx 16.2.0
 libuuid 2.42.4
 libzlib 1.3.2

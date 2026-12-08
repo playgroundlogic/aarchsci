@@ -1,6 +1,6 @@
 # md — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/md.yaml   Built: 2026.12.07.205904   Builder: 584ecd7
-# lock-hash: 4f1d4857928b   packages: 250
+# Source spec: envs/md.yaml   Built: 2026.12.08.194355   Builder: bd17a87
+# lock-hash: 8a7bbd5e781b   packages: 250
 # Regenerate with: ./builder/build-env.sh md
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -129,7 +129,7 @@ libpsl 0.23.1
 libpython 3.14.10
 libraqm 0.11.0
 libsanitizer 14.4.0
-libsqlite 3.54.1
+libsqlite 3.55.0
 libssh2 1.11.1
 libstdcxx 16.2.0
 libstdcxx-devel_linux-aarch64 14.4.0

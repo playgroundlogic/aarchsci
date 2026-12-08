@@ -1,17 +1,17 @@
 # pathology — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pathology.yaml   Built: 2026.12.07.205902   Builder: 584ecd7
-# lock-hash: a44a1a7c3c64   packages: 215
+# Source spec: envs/pathology.yaml   Built: 2026.12.08.194527   Builder: bd17a87
+# lock-hash: 1611b1987e92   packages: 215
 # Regenerate with: ./builder/build-env.sh pathology
 _openmp_mutex 4.5
 aom 3.15.3
-aws-c-auth 1.0.4
+aws-c-auth 1.1.0
 aws-c-cal 1.0.0
 aws-c-common 1.0.7
 aws-c-compression 1.0.0
 aws-c-event-stream 1.0.0
-aws-c-http 1.2.0
+aws-c-http 1.3.1
 aws-c-io 1.1.4
-aws-c-mqtt 1.0.0
+aws-c-mqtt 1.1.5
 aws-c-s3 1.5.3
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
@@ -29,7 +29,7 @@ brotli-bin 1.2.1
 brunsli 0.1
 bzip2 1.0.8
 c-ares 1.34.9
-c-blosc2 3.9.0
+c-blosc2 3.9.1
 ca-certificates 2026.11.20
 cairo 1.18.6
 charls 2.4.5
@@ -127,7 +127,7 @@ libpsl 0.23.1
 libpython 3.14.10
 libraqm 0.11.0
 libre2-11 2025.11.05
-libsqlite 3.54.1
+libsqlite 3.55.0
 libssh2 1.11.1
 libstdcxx 16.2.0
 libstdcxx-ng 16.2.0

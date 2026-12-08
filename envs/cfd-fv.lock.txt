@@ -1,6 +1,6 @@
 # cfd-fv — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/cfd-fv.yaml   Built: 2026.12.06.163613   Builder: a26abf8
-# lock-hash: ac379e89ee82   packages: 56
+# Source spec: envs/cfd-fv.yaml   Built: 2026.12.08.194409   Builder: bd17a87
+# lock-hash: 693e4ff65e10   packages: 56
 # Regenerate with: ./builder/build-env.sh cfd-fv
 _openmp_mutex 4.5
 bzip2 1.0.8
@@ -28,7 +28,7 @@ libnsl 2.0.1
 libopenblas 0.3.34
 libpmix 5.0.8
 libpython 3.11.18
-libsqlite 3.54.1
+libsqlite 3.55.0
 libstdcxx 16.2.0
 libsystemd0 262.2
 libudev1 262.2

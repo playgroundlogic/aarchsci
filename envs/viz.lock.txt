@@ -1,6 +1,6 @@
 # viz — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/viz.yaml   Built: 2026.12.07.205906   Builder: 584ecd7
-# lock-hash: 933e53d75b36   packages: 248
+# Source spec: envs/viz.yaml   Built: 2026.12.08.194400   Builder: bd17a87
+# lock-hash: e6819f286c4c   packages: 248
 # Regenerate with: ./builder/build-env.sh viz
 _openmp_mutex 4.5
 aiohappyeyeballs 2.7.1
@@ -126,8 +126,8 @@ libopenvino-pytorch-frontend 2026.5.0
 libopenvino-tensorflow-frontend 2026.5.0
 libopenvino-tensorflow-lite-frontend 2026.5.0
 libopus 1.6.1
-libpango 1.58.2
-libpango-devel 1.58.2
+libpango 1.58.3
+libpango-devel 1.58.3
 libpciaccess 0.19
 libplacebo 7.387.0
 libpng 1.6.59
@@ -138,7 +138,7 @@ libpython 3.14.10
 libraqm 0.11.0
 librsvg 2.62.4
 libsndfile 1.2.2
-libsqlite 3.54.1
+libsqlite 3.55.0
 libssh2 1.11.1
 libstdcxx 16.2.0
 libsystemd0 262.2
@@ -156,7 +156,7 @@ libwebp-base 1.6.0
 libxcb 1.17.0
 libxcrypt 4.4.38
 libxfont2 2.0.10
-libxkbcommon 1.13.2
+libxkbcommon 1.13.3
 libxkbfile 1.2.0
 libxml2 2.15.4
 libxml2-16 2.15.4
@@ -180,7 +180,7 @@ openjpeg 2.5.4
 openldap 2.7.2
 openssl 3.6.5
 packaging 26.4
-pango 1.58.2
+pango 1.58.3
 paraview 6.2.1
 pcre2 10.49
 pillow 13.0.0
@@ -204,7 +204,7 @@ sdl3 3.4.22
 shaderc 2026.5
 snappy 1.3.1
 spirv-tools 2026.4
-sqlite 3.54.1
+sqlite 3.55.0
 svt-av1 4.3.0
 tbb 2023.2.0
 tcm 1.6.0
@@ -216,7 +216,7 @@ viskores 1.1.0
 vtk-base 9.7.2
 vtk-io-ffmpeg 9.7.2
 wayland 1.26.0
-wslink 2.6.1
+wslink 2.7.0
 x264 1!164.3095
 x265 3.5
 xcb-util 0.4.1

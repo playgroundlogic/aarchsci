@@ -1,6 +1,6 @@
 # geo-ml — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/geo-ml.yaml   Built: 2026.12.07.205905   Builder: 584ecd7
-# lock-hash: cc388185ff8f   packages: 364
+# Source spec: envs/geo-ml.yaml   Built: 2026.12.08.194553   Builder: bd17a87
+# lock-hash: e5ba57a5b2c5   packages: 366
 # Regenerate with: ./builder/build-env.sh geo-ml
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -15,19 +15,19 @@ amply 0.1.7
 arm_pyart 2.3.0
 asttokens 3.0.2
 attrs 26.1.0
-aws-c-auth 1.0.0
+aws-c-auth 1.1.0
 aws-c-cal 1.0.0
 aws-c-common 1.0.7
 aws-c-compression 1.0.0
 aws-c-event-stream 1.0.0
-aws-c-http 1.0.0
-aws-c-io 1.0.0
-aws-c-mqtt 1.0.0
-aws-c-s3 1.1.3
+aws-c-http 1.3.1
+aws-c-io 1.1.4
+aws-c-mqtt 1.1.5
+aws-c-s3 1.5.3
 aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
-aws-crt-cpp 0.43.8
-aws-sdk-cpp 1.11.905
+aws-crt-cpp 0.43.9
+aws-sdk-cpp 1.11.931
 azure-core-cpp 1.16.4
 azure-identity-cpp 1.13.3
 azure-storage-blobs-cpp 12.19.0
@@ -97,7 +97,7 @@ fsspec 2026.9.0
 gdal 3.13.3
 geopandas 1.2.1
 geopandas-base 1.2.1
-geos 3.14.1
+geos 3.15.1
 gflags 2.3.1
 giddy 2.3.9
 giflib 6.1.3
@@ -107,8 +107,8 @@ h5netcdf 1.8.3
 h5py 3.16.0
 hdf4 4.2.15
 hdf5 1.14.6
-hypothesis 6.170.32
-icu 78.3
+hypothesis 6.170.33
+icu 79.1
 idna 3.21
 imageio 2.38.2
 importlib-metadata 10.0.0
@@ -122,7 +122,7 @@ jedi 0.20.1
 jinja2 3.1.6
 jmespath 1.1.0
 joblib 1.6.0
-json-c 0.18
+json-c 0.19
 jupyterlab_widgets 3.0.17
 keyutils 1.6.3
 kiwisolver 1.5.1
@@ -136,11 +136,12 @@ lerc 4.3.0
 libabseil 20260817.0
 libaec 1.1.8
 libarchive 3.8.11
-libarrow 25.0.1
-libarrow-acero 25.0.1
-libarrow-compute 25.0.1
-libarrow-dataset 25.0.1
-libarrow-substrait 25.0.1
+libarrow 26.0.1
+libarrow-acero 26.0.1
+libarrow-compute 26.0.1
+libarrow-dataset 26.0.1
+libarrow-s3 26.0.1
+libarrow-substrait 26.0.1
 libblas 3.11.0
 libboost 1.90.0
 libbrotlicommon 1.2.1
@@ -150,7 +151,7 @@ libcap 2.78
 libcblas 3.11.0
 libcrc32c 1.1.2
 libcurl 8.23.0
-libdeflate 1.26
+libdeflate 1.27
 libedit 3.1.20260512
 libev 4.33
 libevent 2.1.13
@@ -162,16 +163,16 @@ libgcc 16.2.0
 libgdal-core 3.13.3
 libgfortran 16.2.0
 libgfortran5 16.2.0
-libglib 2.90.1
+libglib 2.90.2
 libgomp 16.2.0
-libgoogle-cloud 3.12.0
-libgoogle-cloud-storage 3.12.0
+libgoogle-cloud 3.14.2
+libgoogle-cloud-storage 3.14.2
 libgrpc 1.85.4
-libharfbuzz 15.0.0
+libharfbuzz 15.2.0
 libhwy 1.4.0
 libiconv 1.18
 libjpeg-turbo 3.2.1
-libjxl 0.12.0
+libjxl 0.13.0
 libkml 1.3.0
 liblapack 3.11.0
 liblapacke 3.11.0
@@ -185,7 +186,7 @@ libnsl 2.0.1
 libopenblas 0.3.34
 libopentelemetry-cpp 1.30.0
 libopentelemetry-cpp-headers 1.30.0
-libparquet 25.0.1
+libparquet 26.0.1
 libpng 1.6.59
 libprotobuf 7.35.1
 libpsl 0.23.1
@@ -196,7 +197,7 @@ libre2-11 2025.11.05
 librttopo 1.1.0
 libspatialindex 2.1.0
 libspatialite 5.1.0
-libsqlite 3.54.1
+libsqlite 3.55.0
 libssh2 1.11.1
 libstdcxx 16.2.0
 libsystemd 262.2
@@ -217,7 +218,7 @@ lightgbm 4.7.0
 llvmlite 0.50.0
 locket 1.0.0
 lz4 4.4.5
-lz4-c 1.10.0
+lz4-c 1.11.1
 lzo 2.10
 mapclassify 2.11.0
 markupsafe 3.0.4
@@ -251,7 +252,7 @@ param 2.5.0
 parso 0.8.7
 partd 1.4.2
 patsy 1.0.3
-pcre2 10.47
+pcre2 10.49
 pexpect 4.9.0
 pillow 13.0.0
 pint 0.26.2
@@ -271,15 +272,15 @@ ptyprocess 0.7.0
 pulp 3.3.2
 pure_eval 0.2.4
 py-xgboost 3.4.2
-pyarrow 25.0.1
-pyarrow-core 25.0.1
+pyarrow 26.0.1
+pyarrow-core 26.0.1
 pyct 0.6.0
 pygments 2.21.0
 pyogrio 0.13.0
 pyparsing 3.3.3
 pyproj 3.8.0
 pysal 26.7
-pyshp 3.1.11
+pyshp 3.1.12
 pytest 9.2.0
 python 3.14.10
 python-abi3 3.14
@@ -296,7 +297,7 @@ re2 2025.11.05
 readline 8.3
 requests 2.34.2
 rtree 1.4.1
-s2n 1.7.7
+s2n 1.7.15
 s3fs 2026.9.0
 scikit-image 0.26.0
 scikit-learn 1.9.1
@@ -309,6 +310,7 @@ setuptools 84.2.1
 setuptools-scm 10.3.4
 setuptools_scm 10.3.4
 shapely 2.2.0
+simdjson 5.4.1
 simplejson 4.3.0
 six 1.17.0
 snappy 1.3.1
@@ -323,7 +325,7 @@ spml 0.2.2
 spopt 0.8.0
 spreg 1.9.2
 spvcm 0.3.0
-sqlite 3.54.1
+sqlite 3.55.0
 stack_data 0.6.3
 statsmodels 0.15.0
 tblib 3.2.2
@@ -349,7 +351,7 @@ wrapt 2.5.2
 xarray 2026.12.0
 xerces-c 3.3.0
 xgboost 3.4.2
-xmltodict 1.0.6
+xmltodict 1.1.0
 xorg-libice 1.1.2
 xorg-libsm 1.2.6
 xorg-libx11 1.8.14
@@ -365,4 +367,4 @@ zict 3.0.0
 zipp 4.1.2
 zlib 1.3.2
 zlib-ng 2.3.3
-zstd 1.5.7
+zstd 1.6.0
