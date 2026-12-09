@@ -1,6 +1,6 @@
 # cp2k — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/cp2k.yaml   Built: 2026.12.08.194356   Builder: bd17a87
-# lock-hash: c88441fab024   packages: 114
+# Source spec: envs/cp2k.yaml   Built: 2026.12.09.224117   Builder: 4d14890
+# lock-hash: aa49c7685322   packages: 114
 # Regenerate with: ./builder/build-env.sh cp2k
 _openmp_mutex 4.5
 aws-c-auth 1.0.4
@@ -39,7 +39,7 @@ libasprintf 1.0
 libblas 3.11.0
 libcap 2.78
 libcblas 3.11.0
-libcurl 8.23.0
+libcurl 8.24.0
 libedit 3.1.20260512
 libev 4.33
 libevent 2.1.12
@@ -64,7 +64,7 @@ libopenblas 0.3.34
 libpmix 5.0.8
 libprotobuf 7.35.1
 libpsl 0.23.1
-libpython 3.14.10
+libpython 3.14.11
 libsqlite 3.55.0
 libssh2 1.11.1
 libstdcxx 16.2.0
@@ -73,8 +73,8 @@ libtorch 2.15.0
 libudev1 262.2
 libuuid 2.42.4
 libuv 1.52.1
-libxc 7.1.2
-libxc-c 7.1.2
+libxc 7.2.0
+libxc-c 7.2.0
 libxml2 2.15.4
 libxml2-16 2.15.4
 libxs 1.0.0
@@ -95,7 +95,7 @@ pkg-config 0.29.2
 plumed 2.10.2
 pugixml 1.15
 pybind11-abi 12
-python 3.14.10
+python 3.14.11
 python_abi 3.14
 rdma-core 66.0
 readline 8.3

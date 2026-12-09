@@ -1,6 +1,6 @@
 # pic — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pic.yaml   Built: 2026.12.08.194536   Builder: bd17a87
-# lock-hash: 1d986d328a7e   packages: 148
+# Source spec: envs/pic.yaml   Built: 2026.12.09.224101   Builder: 4d14890
+# lock-hash: 4e415a0a013b   packages: 148
 # Regenerate with: ./builder/build-env.sh pic
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -26,7 +26,7 @@ ca-certificates 2026.11.20
 cairo 1.18.6
 cmyt 2.0.4
 contourpy 1.4.0
-cpython 3.14.10
+cpython 3.14.11
 cycler 0.12.1
 ewah-bool-utils 1.3.0
 fftw 3.3.11
@@ -59,7 +59,7 @@ libbrotlicommon 1.2.1
 libbrotlidec 1.2.1
 libbrotlienc 1.2.1
 libcblas 3.11.0
-libcurl 8.23.0
+libcurl 8.24.0
 libdeflate 1.27
 libedit 3.1.20260512
 libev 4.33
@@ -83,7 +83,7 @@ libnghttp2 1.71.0
 libopenblas 0.3.34
 libpng 1.6.59
 libpsl 0.23.1
-libpython 3.14.10
+libpython 3.14.11
 libraqm 0.11.0
 libsodium 1.0.22
 libsqlite 3.55.0
@@ -119,9 +119,9 @@ pybind11-abi 12
 pydantic 2.14.4
 pydantic-core 2.50.5
 pyparsing 3.3.3
-python 3.14.10
+python 3.14.11
 python-dateutil 4.0.0
-python-gil 3.14.10
+python-gil 3.14.11
 python-tzdata 2026.6
 python_abi 3.14
 qhull 2020.2

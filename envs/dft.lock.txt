@@ -1,6 +1,6 @@
 # dft — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/dft.yaml   Built: 2026.12.08.194358   Builder: bd17a87
-# lock-hash: c3d558163351   packages: 231
+# Source spec: envs/dft.yaml   Built: 2026.12.09.224311   Builder: 4d14890
+# lock-hash: 9123e6e497ca   packages: 231
 # Regenerate with: ./builder/build-env.sh dft
 _openmp_mutex 4.5
 ase 3.30.0
@@ -31,7 +31,7 @@ cosma-scalapack 2.8.5
 costa 2.3.3
 costa-scalapack 2.3.3
 cp2k 2026.2
-cpython 3.14.10
+cpython 3.14.11
 cycler 0.12.1
 dbcsr 2.10.0
 elpa 2026.02.002
@@ -79,7 +79,7 @@ libbrotlienc 1.2.1
 libcap 2.78
 libcblas 3.11.0
 libcbor 0.9.0
-libcurl 8.23.0
+libcurl 8.24.0
 libdeflate 1.27
 libedit 3.1.20260512
 libev 4.33
@@ -116,7 +116,7 @@ libpnetcdf 1.15.1
 libpng 1.6.59
 libprotobuf 7.35.1
 libpsl 0.23.1
-libpython 3.14.10
+libpython 3.14.11
 libraqm 0.11.0
 libsqlite 3.55.0
 libssh2 1.11.1
@@ -130,8 +130,8 @@ libuuid 2.42.4
 libuv 1.52.1
 libvdwxc 0.5.0
 libwebp-base 1.6.0
-libxc 7.1.2
-libxc-c 7.1.2
+libxc 7.2.0
+libxc-c 7.2.0
 libxcb 1.17.0
 libxcrypt 4.4.38
 libxml2 2.15.4
@@ -153,7 +153,7 @@ mpi 1.0.1
 mpi4py 4.1.2
 mpmath 1.4.1
 munkres 1.1.4
-narwhals 2.30.0
+narwhals 2.31.0
 ncurses 6.6
 netcdf-fortran 4.6.4
 networkx 3.7
@@ -185,7 +185,7 @@ pylatexenc 2.11
 pymatgen 2026.10.24
 pymatgen-core 2026.12.3
 pyparsing 3.3.3
-python 3.14.10
+python 3.14.11
 python-dateutil 4.0.0
 python-tzdata 2026.6
 python_abi 3.14

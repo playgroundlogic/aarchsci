@@ -1,6 +1,6 @@
 # geo-ml — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/geo-ml.yaml   Built: 2026.12.08.194553   Builder: bd17a87
-# lock-hash: e5ba57a5b2c5   packages: 366
+# Source spec: envs/geo-ml.yaml   Built: 2026.12.09.224104   Builder: 4d14890
+# lock-hash: 268c125714a8   packages: 366
 # Regenerate with: ./builder/build-env.sh geo-ml
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -64,7 +64,7 @@ colorama 0.4.6
 colorcet 3.2.1
 comm 0.2.3
 contourpy 1.4.0
-cpython 3.14.10
+cpython 3.14.11
 cycler 0.12.1
 cytoolz 1.2.0
 dask 2026.11.0
@@ -107,7 +107,7 @@ h5netcdf 1.8.3
 h5py 3.16.0
 hdf4 4.2.15
 hdf5 1.14.6
-hypothesis 6.170.33
+hypothesis 6.170.35
 icu 79.1
 idna 3.21
 imageio 2.38.2
@@ -118,7 +118,7 @@ interface_meta 1.3.0
 ipython 9.19.1
 ipython_pygments_lexers 1.2.0
 ipywidgets 8.1.9
-jedi 0.20.1
+jedi 0.20.2
 jinja2 3.1.6
 jmespath 1.1.0
 joblib 1.6.0
@@ -150,7 +150,7 @@ libbrotlienc 1.2.1
 libcap 2.78
 libcblas 3.11.0
 libcrc32c 1.1.2
-libcurl 8.23.0
+libcurl 8.24.0
 libdeflate 1.27
 libedit 3.1.20260512
 libev 4.33
@@ -191,9 +191,9 @@ libpng 1.6.59
 libprotobuf 7.35.1
 libpsl 0.23.1
 libpysal 4.15.1
-libpython 3.14.10
+libpython 3.14.11
 libraqm 0.11.0
-libre2-11 2025.11.05
+libre2-11 2026.12.08
 librttopo 1.1.0
 libspatialindex 2.1.0
 libspatialite 5.1.0
@@ -233,7 +233,7 @@ multidict 7.2.1
 multipledispatch 1.0.0
 munkres 1.1.4
 muparser 2.3.5
-narwhals 2.30.0
+narwhals 2.31.0
 ncurses 6.6
 netcdf4 1.7.5
 networkx 3.7
@@ -249,7 +249,7 @@ orc 2.3.1
 packaging 26.4
 pandas 3.1.2
 param 2.5.0
-parso 0.8.7
+parso 0.8.8
 partd 1.4.2
 patsy 1.0.3
 pcre2 10.49
@@ -258,7 +258,7 @@ pillow 13.0.0
 pint 0.26.2
 pip 26.3
 pixman 0.46.4
-platformdirs 4.14.9
+platformdirs 4.14.10
 pluggy 1.7.0
 pointpats 2.6.0
 pooch 1.9.0
@@ -280,12 +280,12 @@ pyogrio 0.13.0
 pyparsing 3.3.3
 pyproj 3.8.0
 pysal 26.7
-pyshp 3.1.12
+pyshp 3.1.14
 pytest 9.2.0
-python 3.14.10
+python 3.14.11
 python-abi3 3.14
 python-dateutil 2.9.0.post0
-python-gil 3.14.10
+python-gil 3.14.11
 python_abi 3.14
 pytz 2026.6
 pyyaml 6.0.3
@@ -293,7 +293,7 @@ qhull 2020.2
 quantecon 0.13.1
 rasterio 1.5.2
 rasterstats 0.23.0
-re2 2025.11.05
+re2 2026.12.08
 readline 8.3
 requests 2.34.2
 rtree 1.4.1
@@ -351,7 +351,7 @@ wrapt 2.5.2
 xarray 2026.12.0
 xerces-c 3.3.0
 xgboost 3.4.2
-xmltodict 1.1.0
+xmltodict 1.1.1
 xorg-libice 1.1.2
 xorg-libsm 1.2.6
 xorg-libx11 1.8.14
