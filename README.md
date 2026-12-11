@@ -109,7 +109,7 @@ neither moves; comparing one against the other just looks like a mismatch when i
 | [`earth-observation`](envs/earth-observation.yaml) | 259 | + xarray, dask, rioxarray, stackstac, pystac-client, odc-stac, netcdf4, zarr, boto3 |
 | [`geo-ml`](envs/geo-ml.yaml) | 366 | + scikit-learn, xgboost, lightgbm, geopandas, pysal, statsmodels, datashader, scipy-tests |
 | [`climate`](envs/climate.yaml) | 276 | xarray/dask + flox, cartopy, cfgrib, eccodes, metpy, xesmf, esmpy, cdo, nco, gsw |
-| [`pointcloud`](envs/pointcloud.yaml) | 223 | + pdal, python-pdal, laspy, richdem (LiDAR / DEM / terrain) |
+| [`pointcloud`](envs/pointcloud.yaml) | 231 | + pdal, python-pdal, laspy, richdem (LiDAR / DEM / terrain) |
 | [`comp-chem`](envs/comp-chem.yaml) | 214 | rdkit, openbabel, openmm, mdanalysis, mdtraj, ase, pyscf, vina, cantera — **xtb removed 2026-10-18**, see below |
 | [`dft`](envs/dft.yaml) | 231 | gpaw, siesta, **cp2k**, nwchem, quantum-espresso + sssp, ase, libxc, libvdwxc, ELPA, ScaLAPACK, OpenMPI, spglib, phonopy, pymatgen |
 | [`md`](envs/md.yaml) | 250 | gromacs, lammps, ambertools, OpenMPI, mdanalysis, mdtraj, parmed |
@@ -126,7 +126,7 @@ neither moves; comparing one against the other just looks like a mismatch when i
 | [`cp2k`](envs/cp2k.yaml) | 114 | **deprecated** — CP2K now ships inside [`dft`](envs/dft.yaml); kept as a transition alias |
 | [`pathology`](envs/pathology.yaml) | 215 | OpenSlide + openslide-python, tifffile/imagecodecs, scikit-image, zarr, dask — whole-slide imaging |
 | [`quantum`](envs/quantum.yaml) | 157 | Qiskit + Aer (CPU), qiskit-algorithms/optimization/machine-learning, openfermion, QuTiP — quantum circuit simulation |
-| [`hep`](envs/hep.yaml) | 353 | ROOT, Pythia8, Geant4 (headless) + data, HepMC3, FastJet, LHAPDF, YODA, uproot, awkward — high-energy physics |
+| [`hep`](envs/hep.yaml) | 350 | ROOT, Pythia8, Geant4 (headless) + data, HepMC3, FastJet, LHAPDF, YODA, uproot, awkward — high-energy physics |
 | [`pic`](envs/pic.yaml) | 148 | WarpX (electromagnetic particle-in-cell) + AMReX/pyAMReX, openPMD, yt — plasma physics, OpenMP-threaded |
 | [`structbio`](envs/structbio.yaml) | 114 | cctbx + gemmi (two independent symmetry implementations), biopython — crystallography |
 | [`popgen`](envs/popgen.yaml) | 221 | msprime + tskit, tszip, demes, scikit-allel — coalescent simulation / population genetics |
