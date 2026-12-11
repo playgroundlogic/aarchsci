@@ -1,6 +1,6 @@
 # geo-ml — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/geo-ml.yaml   Built: 2026.12.09.224104   Builder: 4d14890
-# lock-hash: 268c125714a8   packages: 366
+# Source spec: envs/geo-ml.yaml   Built: 2026.12.11.002925   Builder: f368485
+# lock-hash: 5578e102f3a1   packages: 366
 # Regenerate with: ./builder/build-env.sh geo-ml
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -107,7 +107,7 @@ h5netcdf 1.8.3
 h5py 3.16.0
 hdf4 4.2.15
 hdf5 1.14.6
-hypothesis 6.170.35
+hypothesis 6.170.40
 icu 79.1
 idna 3.21
 imageio 2.38.2
@@ -256,7 +256,7 @@ pcre2 10.49
 pexpect 4.9.0
 pillow 13.0.0
 pint 0.26.2
-pip 26.3
+pip 26.3.1
 pixman 0.46.4
 platformdirs 4.14.10
 pluggy 1.7.0
@@ -300,7 +300,7 @@ rtree 1.4.1
 s2n 1.7.15
 s3fs 2026.9.0
 scikit-image 0.26.0
-scikit-learn 1.9.1
+scikit-learn 1.10.0
 scipy 1.18.1
 scipy-tests 1.18.1
 seaborn 0.13.2

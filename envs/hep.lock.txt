@@ -1,6 +1,6 @@
 # hep — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/hep.yaml   Built: 2026.12.09.224105   Builder: 4d14890
-# lock-hash: 589dc1144fb4   packages: 353
+# Source spec: envs/hep.yaml   Built: 2026.12.11.002925   Builder: f368485
+# lock-hash: 31b35c984e5c   packages: 350
 # Regenerate with: ./builder/build-env.sh hep
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -10,7 +10,7 @@ argon2-cffi 25.1.0
 argon2-cffi-bindings 26.2.0
 arrow 1.4.0
 asttokens 3.0.2
-async-lru 2.4.0
+async-lru 2.5.0
 at-spi2-atk 2.38.0
 at-spi2-core 2.40.3
 atk-1.0 2.38.0
@@ -29,8 +29,6 @@ aws-checksums 1.0.1
 babel 2.19.0
 beautifulsoup4 4.15.0
 binutils_impl_linux-aarch64 2.46.1
-bleach 6.4.0
-bleach-with-css 6.4.0
 brotli 1.2.1
 brotli-bin 1.2.1
 bzip2 1.0.8
@@ -234,7 +232,7 @@ metakernel 1.0.7
 mistune 3.4.0
 munkres 1.1.4
 nbclient 0.11.0
-nbconvert-core 7.17.2
+nbconvert-core 7.18.0
 nbformat 5.11.1
 ncurses 6.6
 nest-asyncio2 1.7.4
@@ -255,7 +253,7 @@ pcre 8.45
 pcre2 10.49
 pexpect 4.9.0
 pillow 13.0.0
-pip 26.3
+pip 26.3.1
 pixman 0.46.4
 platformdirs 4.14.10
 portalocker 4.4.2
@@ -304,11 +302,11 @@ sysroot_linux-aarch64 2.17
 tbb 2023.2.0
 tcm 1.6.0
 terminado 0.19.0
-tinycss2 1.4.0
 tk 8.6.13
 tornado 6.6.2
 tqdm 4.70.1
 traitlets 5.16.1
+turbohtml 1.16.5
 typing-extensions 4.16.0
 typing_extensions 4.16.0
 typing_utils 0.1.0
@@ -322,7 +320,6 @@ vector-classes 1.4.5
 wayland 1.26.0
 wcwidth 0.9.6
 webcolors 25.10.0
-webencodings 0.6.1
 websocket-client 1.9.2
 xerces-c 3.3.0
 xkeyboard-config 2.48

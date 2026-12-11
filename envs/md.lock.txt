@@ -1,6 +1,6 @@
 # md — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/md.yaml   Built: 2026.12.09.224306   Builder: 4d14890
-# lock-hash: daaf793fc90d   packages: 250
+# Source spec: envs/md.yaml   Built: 2026.12.11.003131   Builder: f368485
+# lock-hash: c62822ac413b   packages: 250
 # Regenerate with: ./builder/build-env.sh md
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -38,7 +38,7 @@ contourpy 1.4.0
 cpython 3.14.11
 cycler 0.12.1
 fftw 3.3.11
-filelock 4.4.1
+filelock 4.4.2
 font-ttf-dejavu-sans-mono 2.37
 font-ttf-inconsolata 3.000
 font-ttf-source-code-pro 2.038
@@ -188,7 +188,7 @@ patsy 1.0.3
 pcre2 10.49
 perl 5.44.0
 pillow 13.0.0
-pip 26.3
+pip 26.3.1
 pixman 0.46.4
 pkg-config 0.29.2
 platformdirs 4.14.10
@@ -216,7 +216,7 @@ requests 2.34.2
 rhash 1.4.6
 rich 15.0.0
 s2n 1.7.15
-scikit-learn 1.9.1
+scikit-learn 1.10.0
 scipy 1.18.1
 seaborn 0.13.2
 seaborn-base 0.13.2

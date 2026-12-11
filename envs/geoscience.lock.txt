@@ -1,6 +1,6 @@
 # geoscience — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/geoscience.yaml   Built: 2026.12.09.224103   Builder: 4d14890
-# lock-hash: 8228c2e4b3ee   packages: 104
+# Source spec: envs/geoscience.yaml   Built: 2026.12.11.003135   Builder: f368485
+# lock-hash: 4348260d793d   packages: 104
 # Regenerate with: ./builder/build-env.sh geoscience
 _openmp_mutex 4.5
 brotli 1.2.1
@@ -79,7 +79,7 @@ packaging 26.4
 pandas 3.1.2
 pcre2 10.49
 pillow 13.0.0
-pip 26.3
+pip 26.3.1
 pixman 0.46.4
 pthread-stubs 0.4
 pyparsing 3.3.3
