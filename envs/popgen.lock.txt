@@ -1,6 +1,6 @@
 # popgen — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/popgen.yaml   Built: 2026.12.11.003105   Builder: f368485
-# lock-hash: 6324568df68b   packages: 221
+# Source spec: envs/popgen.yaml   Built: 2026.12.12.004452   Builder: 682801e
+# lock-hash: 9b2832b96514   packages: 221
 # Regenerate with: ./builder/build-env.sh popgen
 _openmp_mutex 4.5
 attrs 26.1.0
@@ -172,7 +172,7 @@ pthread-stubs 0.4
 pyarrow 26.0.1
 pyarrow-core 26.0.1
 pyparsing 3.3.3
-pyslim 1.1.1
+pyslim 1.2.0
 python 3.14.11
 python-dateutil 4.0.0
 python-tzdata 2026.6

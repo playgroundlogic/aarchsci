@@ -1,6 +1,6 @@
 # gw — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/gw.yaml   Built: 2026.12.11.003118   Builder: f368485
-# lock-hash: b1f1e336d0a6   packages: 234
+# Source spec: envs/gw.yaml   Built: 2026.12.12.004451   Builder: 682801e
+# lock-hash: a616318f413a   packages: 234
 # Regenerate with: ./builder/build-env.sh gw
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -72,7 +72,7 @@ hdf5 2.2.0
 healpy 1.20.1
 htgettoken 2.7
 icu 79.1
-idna 3.21
+idna 3.22
 igwn-auth-utils 1.4.0
 igwn-ligolw 2.2.0
 igwn-segments 2.1.2
@@ -206,7 +206,7 @@ pytz 2026.6
 pyyaml 6.0.3
 qhull 2020.2
 readline 8.3
-regex 2026.12.8
+regex 2026.12.10
 requests 2.34.2
 s2n 1.7.15
 safe-netrc 1.0.1
