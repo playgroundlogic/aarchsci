@@ -1,6 +1,6 @@
 # nlp — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/nlp.yaml   Built: 2026.12.12.004452   Builder: 682801e
-# lock-hash: 030c4fdc27f2   packages: 88
+# Source spec: envs/nlp.yaml   Built: 2026.12.12.232107   Builder: 7b7dad8
+# lock-hash: 6111bd7c3508   packages: 88
 # Regenerate with: ./builder/build-env.sh nlp
 _openmp_mutex 4.5
 annotated-doc 0.0.7
@@ -75,7 +75,7 @@ spacy-legacy 3.0.12
 spacy-loggers 1.0.5
 spacy-model-en_core_web_sm 3.8.0
 srsly 2.5.5
-thinc 8.3.13
+thinc 10.0.0
 tk 8.6.13
 tqdm 4.70.1
 typer 0.29.3

@@ -1,6 +1,6 @@
 # geo-ml — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/geo-ml.yaml   Built: 2026.12.12.004449   Builder: 682801e
-# lock-hash: ec2047b21ba1   packages: 366
+# Source spec: envs/geo-ml.yaml   Built: 2026.12.12.232108   Builder: 7b7dad8
+# lock-hash: 49e346514d21   packages: 366
 # Regenerate with: ./builder/build-env.sh geo-ml
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -20,7 +20,7 @@ aws-c-cal 1.0.0
 aws-c-common 1.0.7
 aws-c-compression 1.0.0
 aws-c-event-stream 1.0.0
-aws-c-http 1.3.1
+aws-c-http 1.3.2
 aws-c-io 1.1.4
 aws-c-mqtt 1.1.5
 aws-c-s3 1.5.3
@@ -94,7 +94,7 @@ freexl 2.0.0
 fribidi 1.0.18
 frozenlist 1.8.0
 fsspec 2026.9.0
-gdal 3.13.3
+gdal 3.13.4
 geopandas 1.2.1
 geopandas-base 1.2.1
 geos 3.15.1
@@ -107,7 +107,7 @@ h5netcdf 1.8.3
 h5py 3.16.0
 hdf4 4.2.15
 hdf5 1.14.6
-hypothesis 6.173.0
+hypothesis 6.173.2
 icu 79.1
 idna 3.22
 imageio 2.38.2
@@ -160,7 +160,7 @@ libffi 3.7.0
 libfreetype 2.15.0
 libfreetype6 2.15.0
 libgcc 16.2.0
-libgdal-core 3.13.3
+libgdal-core 3.13.4
 libgfortran 16.2.0
 libgfortran5 16.2.0
 libglib 2.90.2
