@@ -132,7 +132,7 @@ neither moves; comparing one against the other just looks like a mismatch when i
 | [`popgen`](envs/popgen.yaml) | 221 | msprime + tskit, tszip, demes, scikit-allel — coalescent simulation / population genetics |
 | [`tomography`](envs/tomography.yaml) | 88 | ASTRA (CPU) + TomoPy, scikit-image, tifffile — CT reconstruction |
 | [`psi4`](envs/psi4.yaml) | 84 | Psi4 — correlated-wavefunction molecular quantum chemistry (HF, DFT, MP2, CC) |
-| [`nlp`](envs/nlp.yaml) | 88 | spaCy + the packaged `en_core_web_sm` pipeline — NLP, no model download |
+| [`nlp`](envs/nlp.yaml) | 91 | spaCy + the packaged `en_core_web_sm` pipeline — NLP, no model download |
 | [`gw`](envs/gw.yaml) | 234 | Bilby, LALSuite, PyCBC — gravitational-wave parameter estimation (python 3.13) |
 
 `dft`, `md`, `fem-cfd` and `cfd-fv` are the MPI-parallel envs, so their verification goes

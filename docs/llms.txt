@@ -395,7 +395,7 @@ verification is `Rscript /opt/aarchsci/smoke.R` and it is run the same way.
     no bug satisfies by accident; and the SCF energy invariant under a rigid 5 A translation
     to 1e-8 Hartree. The `psi4 >=1.11` floor is load-bearing: 1.10 installs cleanly against
     libxc-c 7.1.2 and then dies during `import psi4` building its functional table.)
-  - `nlp` (88 pkgs — spacy 3.8.16 + spacy-model-en_core_web_sm, numpy; natural-language
+  - `nlp` (91 pkgs — spacy 3.8.16 + spacy-model-en_core_web_sm, numpy; natural-language
     processing. ITS OWN ENV: nothing in the catalog is adjacent (issue #44). THE MODEL IS A
     PACKAGE, NOT A DOWNLOAD, which is what makes this env viable — spaCy's documented path
     is `python -m spacy download en_core_web_sm`, a runtime fetch from GitHub, and
