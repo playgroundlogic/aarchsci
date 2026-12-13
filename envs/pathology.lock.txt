@@ -1,6 +1,6 @@
 # pathology — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pathology.yaml   Built: 2026.12.12.232105   Builder: 7b7dad8
-# lock-hash: 2f003fbd89ff   packages: 215
+# Source spec: envs/pathology.yaml   Built: 2026.12.13.230509   Builder: 9cbab6e
+# lock-hash: 8f1673f0688e   packages: 215
 # Regenerate with: ./builder/build-env.sh pathology
 _openmp_mutex 4.5
 aom 3.15.3
@@ -17,9 +17,9 @@ aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
 aws-crt-cpp 0.43.9
 aws-sdk-cpp 1.11.931
-azure-core-cpp 1.16.4
+azure-core-cpp 1.16.5
 azure-identity-cpp 1.13.3
-azure-storage-blobs-cpp 12.19.0
+azure-storage-blobs-cpp 12.19.1
 azure-storage-common-cpp 12.15.0
 azure-storage-files-datalake-cpp 12.17.0
 blosc 1.21.7
@@ -194,7 +194,7 @@ snappy 1.3.1
 sortedcontainers 2.4.0
 svt-av1 4.3.0
 tblib 3.2.2
-tifffile 2026.11.26
+tifffile 2026.12.12
 tk 8.6.13
 toolz 1.2.0
 tornado 6.6.2
