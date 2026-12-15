@@ -1,6 +1,6 @@
 # gw — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/gw.yaml   Built: 2026.12.13.230507   Builder: 9cbab6e
-# lock-hash: 6db5db5b841c   packages: 234
+# Source spec: envs/gw.yaml   Built: 2026.12.15.035945   Builder: a103c4e
+# lock-hash: eb1e820f65e8   packages: 234
 # Regenerate with: ./builder/build-env.sh gw
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -10,7 +10,7 @@ arviz-plots 1.3.2
 arviz-stats 1.3.3
 arviz-stats-core 1.3.3
 astropy-base 8.0.3
-astropy-iers-data 0.2026.12.7.0.34.41
+astropy-iers-data 0.2026.12.14.0.39.43
 attrs 26.1.0
 aws-c-auth 1.0.4
 aws-c-cal 1.0.0
@@ -203,7 +203,7 @@ python-lalsimulation 7.0.1
 python-tzdata 2026.6
 python_abi 3.13
 pytz 2026.6
-pyyaml 6.0.3
+pyyaml 6.0.4
 qhull 2020.2
 readline 8.3
 regex 2026.12.10

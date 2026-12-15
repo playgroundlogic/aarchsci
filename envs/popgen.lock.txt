@@ -1,6 +1,6 @@
 # popgen — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/popgen.yaml   Built: 2026.12.12.232109   Builder: 7b7dad8
-# lock-hash: 595ea57cdd90   packages: 221
+# Source spec: envs/popgen.yaml   Built: 2026.12.15.035947   Builder: a103c4e
+# lock-hash: 36a6f3e221c1   packages: 221
 # Regenerate with: ./builder/build-env.sh popgen
 _openmp_mutex 4.5
 attrs 26.1.0
@@ -17,9 +17,9 @@ aws-c-sdkutils 1.0.1
 aws-checksums 1.0.1
 aws-crt-cpp 0.43.9
 aws-sdk-cpp 1.11.931
-azure-core-cpp 1.16.4
+azure-core-cpp 1.16.5
 azure-identity-cpp 1.13.3
-azure-storage-blobs-cpp 12.19.0
+azure-storage-blobs-cpp 12.19.1
 azure-storage-common-cpp 12.15.0
 azure-storage-files-datalake-cpp 12.17.0
 bokeh 3.10.2
@@ -177,7 +177,7 @@ python 3.14.11
 python-dateutil 4.0.0
 python-tzdata 2026.6
 python_abi 3.14
-pyyaml 6.0.3
+pyyaml 6.0.4
 qhull 2020.2
 re2 2026.12.08
 readline 8.3
