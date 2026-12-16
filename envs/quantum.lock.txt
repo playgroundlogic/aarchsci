@@ -1,6 +1,6 @@
 # quantum — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/quantum.yaml   Built: 2026.12.12.004453   Builder: 682801e
-# lock-hash: 5de75502615d   packages: 157
+# Source spec: envs/quantum.yaml   Built: 2026.12.16.030541   Builder: f07382c
+# lock-hash: f6b247d3e194   packages: 157
 # Regenerate with: ./builder/build-env.sh quantum
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -132,7 +132,7 @@ qiskit-aer 0.18.2
 qiskit-algorithms 0.4.0
 qiskit-machine-learning 0.9.1
 qiskit-optimization 0.7.0
-qutip 5.3.1
+qutip 5.4.0
 readline 8.3
 requests 2.32.5
 rustworkx 0.18.1
@@ -146,10 +146,10 @@ stevedore 5.10.0
 sympy 1.14.0
 threadpoolctl 3.8.0
 tk 8.6.13
-tqdm 4.70.1
+tqdm 4.70.2
 typing_extensions 4.16.0
 tzdata 2026e
-urllib3 2.8.0
+urllib3 2.8.1
 xorg-libice 1.1.2
 xorg-libsm 1.2.6
 xorg-libx11 1.8.14

@@ -1,6 +1,6 @@
 # pathology — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pathology.yaml   Built: 2026.12.15.035946   Builder: a103c4e
-# lock-hash: c5356fb1ce2f   packages: 215
+# Source spec: envs/pathology.yaml   Built: 2026.12.16.030711   Builder: f07382c
+# lock-hash: 3fbec1fa4d5d   packages: 215
 # Regenerate with: ./builder/build-env.sh pathology
 _openmp_mutex 4.5
 aom 3.15.3
@@ -180,7 +180,7 @@ python 3.14.11
 python-dateutil 4.0.0
 python-tzdata 2026.6
 python_abi 3.14
-pyyaml 6.0.4
+pyyaml 6.0.5
 qhull 2020.2
 rav1e 0.8.1
 re2 2026.12.08
