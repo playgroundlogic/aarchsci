@@ -1,6 +1,6 @@
 # pic — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pic.yaml   Built: 2026.12.16.030546   Builder: f07382c
-# lock-hash: 05284b6e713e   packages: 148
+# Source spec: envs/pic.yaml   Built: 2026.12.16.181350   Builder: 874d933
+# lock-hash: 4333e0181e86   packages: 148
 # Regenerate with: ./builder/build-env.sh pic
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -118,7 +118,7 @@ pyamrex 26.12
 pybind11-abi 12
 pydantic 2.14.4
 pydantic-core 2.50.5
-pyparsing 3.3.3
+pyparsing 3.3.4
 python 3.14.11
 python-dateutil 4.0.0
 python-gil 3.14.11

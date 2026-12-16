@@ -1,6 +1,6 @@
 # quantum — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/quantum.yaml   Built: 2026.12.16.030541   Builder: f07382c
-# lock-hash: f6b247d3e194   packages: 157
+# Source spec: envs/quantum.yaml   Built: 2026.12.16.181351   Builder: 874d933
+# lock-hash: 669ccb323916   packages: 157
 # Regenerate with: ./builder/build-env.sh quantum
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -119,7 +119,7 @@ psutil 7.2.2
 pthread-stubs 0.4
 pubchempy 1.0.5
 pylatexenc 2.11
-pyparsing 3.3.3
+pyparsing 3.3.4
 python 3.14.11
 python-dateutil 4.0.0
 python-gil 3.14.11

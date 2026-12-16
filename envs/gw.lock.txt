@@ -1,6 +1,6 @@
 # gw — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/gw.yaml   Built: 2026.12.16.030542   Builder: f07382c
-# lock-hash: 9283c2542e6a   packages: 234
+# Source spec: envs/gw.yaml   Built: 2026.12.16.181350   Builder: 874d933
+# lock-hash: bad0faa9b437   packages: 235
 # Regenerate with: ./builder/build-env.sh gw
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -76,7 +76,7 @@ idna 3.22
 igwn-auth-utils 1.4.0
 igwn-ligolw 2.2.0
 igwn-segments 2.1.2
-importlib-metadata 10.0.0
+importlib-metadata 10.2.0
 invoke 3.0.3
 jinja2 3.1.6
 jplephem 2.24
@@ -97,6 +97,7 @@ lalpulsar-data 8.0.1
 lalsimulation 7.0.1
 lalsimulation-data 7.0.1
 lalsuite 8.0.2
+lazy-importer 0.1.0
 lazy-loader 0.6
 lazy_loader 0.6
 lcms2 2.20
@@ -187,7 +188,7 @@ pyerfa 2.0.1.5
 pyjwt 2.15.1
 pykerr 0.2.0
 pynacl 1.6.2
-pyparsing 3.3.3
+pyparsing 3.3.4
 python 3.13.18
 python-dateutil 4.0.0
 python-gil 3.13.18

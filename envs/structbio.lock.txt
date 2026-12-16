@@ -1,6 +1,6 @@
 # structbio — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/structbio.yaml   Built: 2026.12.16.030743   Builder: f07382c
-# lock-hash: ebb62a859a23   packages: 114
+# Source spec: envs/structbio.yaml   Built: 2026.12.16.181350   Builder: 874d933
+# lock-hash: e8a6b0f2fa98   packages: 114
 # Regenerate with: ./builder/build-env.sh structbio
 _openmp_mutex 4.5
 biopython 1.88
@@ -89,7 +89,7 @@ pixman 0.46.4
 psutil 7.2.2
 pthread-stubs 0.4
 pycairo 1.29.2
-pyparsing 3.3.3
+pyparsing 3.3.4
 python 3.14.11
 python-dateutil 4.0.0
 python-tzdata 2026.6

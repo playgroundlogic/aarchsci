@@ -1,6 +1,6 @@
 # comp-chem — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/comp-chem.yaml   Built: 2026.12.16.030542   Builder: f07382c
-# lock-hash: cddc855dce99   packages: 214
+# Source spec: envs/comp-chem.yaml   Built: 2026.12.16.181439   Builder: 874d933
+# lock-hash: 338902fae28d   packages: 214
 # Regenerate with: ./builder/build-env.sh comp-chem
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -167,7 +167,7 @@ py-cpuinfo 9.0.0
 pybind11-abi 11
 pycairo 1.29.2
 pyedr 0.8.0
-pyparsing 3.3.2
+pyparsing 3.3.4
 pyscf 2.15.1
 pytables 3.11.1
 python 3.14.10

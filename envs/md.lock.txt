@@ -1,6 +1,6 @@
 # md — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/md.yaml   Built: 2026.12.16.030753   Builder: f07382c
-# lock-hash: f83e30a9f758   packages: 250
+# Source spec: envs/md.yaml   Built: 2026.12.16.181350   Builder: 874d933
+# lock-hash: 78eeb13dfb75   packages: 250
 # Regenerate with: ./builder/build-env.sh md
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -201,7 +201,7 @@ pydantic 2.14.4
 pydantic-core 2.50.5
 pyedr 0.8.0
 pygments 2.21.0
-pyparsing 3.3.2
+pyparsing 3.3.4
 pytables 3.11.1
 python 3.14.10
 python-dateutil 4.0.0
