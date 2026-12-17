@@ -1,6 +1,6 @@
 # single-cell — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/single-cell.yaml   Built: 2026.12.16.181521   Builder: 874d933
-# lock-hash: 959977210525   packages: 542
+# Source spec: envs/single-cell.yaml   Built: 2026.12.17.144006   Builder: 7d30422
+# lock-hash: a0ae2edae5d3   packages: 542
 # Regenerate with: ./builder/build-env.sh single-cell
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -107,7 +107,7 @@ gxx_impl_linux-aarch64 16.2.0
 gxx_linux-aarch64 16.2.0
 h5py 3.16.0
 hdf5 2.2.0
-hypothesis 6.176.1
+hypothesis 6.177.0
 icu 78.3
 idna 3.22
 igraph 1.0.1
@@ -265,7 +265,7 @@ optree 0.20.0
 orc 2.3.1
 packaging 26.4
 pandas 3.1.2
-pandoc 3.14
+pandoc 3.15
 param 2.5.0
 partd 1.4.2
 pathlib-abc 0.5.2
@@ -351,7 +351,7 @@ r-generics 0.1.4
 r-ggplot2 4.0.5
 r-ggrepel 0.9.8
 r-ggridges 0.5.7
-r-globals 0.20.0
+r-globals 0.21.0
 r-glue 1.8.1
 r-goftest 1.2_3
 r-gplots 3.3.0
@@ -379,7 +379,7 @@ r-lattice 0.23_1
 r-lazyeval 0.2.3
 r-leidenbase 0.1.36
 r-lifecycle 1.0.5
-r-listenv 1.1.0
+r-listenv 1.2.0
 r-lmtest 0.9_40
 r-magrittr 2.0.5
 r-mass 7.3_66
