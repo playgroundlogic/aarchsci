@@ -1,6 +1,6 @@
 # viz — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/viz.yaml   Built: 2026.12.17.144005   Builder: 7d30422
-# lock-hash: f70470fd0e8e   packages: 247
+# Source spec: envs/viz.yaml   Built: 2026.12.18.141106   Builder: 68580e5
+# lock-hash: f4e26d17c7f6   packages: 247
 # Regenerate with: ./builder/build-env.sh viz
 _openmp_mutex 4.5
 aiohappyeyeballs 2.7.1
@@ -99,7 +99,7 @@ libharu 2.4.6
 libhwloc 2.15.0
 libhwy 1.4.0
 libiconv 1.18
-libjpeg-turbo 3.2.1
+libjpeg-turbo 3.2.2
 libjxl 0.13.0
 liblapack 3.11.0
 libllvm23 23.1.7
@@ -140,10 +140,10 @@ libsndfile 1.2.2
 libsqlite 3.55.0
 libssh2 1.11.1
 libstdcxx 16.2.0
-libsystemd0 262.2
+libsystemd0 263
 libtheora 1.2.0
 libtiff 4.7.2
-libudev1 262.2
+libudev1 263
 libunwind 1.8.3
 liburing 2.15
 libusb 1.0.30

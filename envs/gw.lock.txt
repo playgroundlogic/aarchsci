@@ -1,6 +1,6 @@
 # gw — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/gw.yaml   Built: 2026.12.17.144008   Builder: 7d30422
-# lock-hash: db3785f976a6   packages: 235
+# Source spec: envs/gw.yaml   Built: 2026.12.18.141107   Builder: 68580e5
+# lock-hash: 91148b7a7f88   packages: 235
 # Regenerate with: ./builder/build-env.sh gw
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -129,7 +129,7 @@ libglib 2.90.2
 libgomp 16.2.0
 libharfbuzz 15.2.0
 libiconv 1.18
-libjpeg-turbo 3.2.1
+libjpeg-turbo 3.2.2
 liblal 8.0.1
 liblalburst 3.0.1
 liblalframe 3.1.1

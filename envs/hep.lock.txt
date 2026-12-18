@@ -1,6 +1,6 @@
 # hep — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/hep.yaml   Built: 2026.12.17.144006   Builder: 7d30422
-# lock-hash: 177bb057ffba   packages: 347
+# Source spec: envs/hep.yaml   Built: 2026.12.18.141106   Builder: 68580e5
+# lock-hash: 96056b1df5d9   packages: 347
 # Regenerate with: ./builder/build-env.sh hep
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -184,7 +184,7 @@ libharfbuzz 15.2.0
 libharfbuzz-devel 15.2.0
 libhwloc 2.15.0
 libiconv 1.18
-libjpeg-turbo 3.2.1
+libjpeg-turbo 3.2.2
 liblapack 3.11.0
 libllvm20 20.1.8
 liblzma 5.8.5

@@ -1,6 +1,6 @@
 # pathology — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pathology.yaml   Built: 2026.12.16.181351   Builder: 874d933
-# lock-hash: 82962a01dc7a   packages: 216
+# Source spec: envs/pathology.yaml   Built: 2026.12.18.141106   Builder: 68580e5
+# lock-hash: 4a7b573c59d5   packages: 216
 # Regenerate with: ./builder/build-env.sh pathology
 _openmp_mutex 4.5
 aom 3.15.3
@@ -111,7 +111,7 @@ libgrpc 1.85.4
 libharfbuzz 15.2.0
 libhwy 1.4.0
 libiconv 1.18
-libjpeg-turbo 3.2.1
+libjpeg-turbo 3.2.2
 libjxl 0.13.0
 liblapack 3.11.0
 liblzma 5.8.5
@@ -132,8 +132,8 @@ libsqlite 3.55.0
 libssh2 1.11.1
 libstdcxx 16.2.0
 libstdcxx-ng 16.2.0
-libsystemd 262.2
-libsystemd0 262.2
+libsystemd 263
+libsystemd0 263
 libthrift 0.25.0
 libtiff 4.7.2
 libutf8proc 2.12.0

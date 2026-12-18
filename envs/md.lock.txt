@@ -1,6 +1,6 @@
 # md — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/md.yaml   Built: 2026.12.16.181350   Builder: 874d933
-# lock-hash: 78eeb13dfb75   packages: 250
+# Source spec: envs/md.yaml   Built: 2026.12.18.141312   Builder: 68580e5
+# lock-hash: 828203b13b8d   packages: 250
 # Regenerate with: ./builder/build-env.sh md
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -114,7 +114,7 @@ libharfbuzz 15.2.0
 libhwloc 2.13.0
 libiconv 1.18
 libidn2 2.3.8
-libjpeg-turbo 3.2.1
+libjpeg-turbo 3.2.2
 liblapack 3.11.0
 liblzma 5.8.5
 libmpdec 4.0.0
@@ -134,9 +134,9 @@ libssh2 1.11.1
 libstdcxx 16.2.0
 libstdcxx-devel_linux-aarch64 14.4.0
 libstdcxx-ng 16.2.0
-libsystemd0 262.2
+libsystemd0 263
 libtiff 4.7.2
-libudev1 262.2
+libudev1 263
 libunistring 1.5
 libuuid 2.42.4
 libuv 1.52.1
