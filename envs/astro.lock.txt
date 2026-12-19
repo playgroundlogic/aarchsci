@@ -1,6 +1,6 @@
 # astro — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/astro.yaml   Built: 2026.12.18.141109   Builder: 68580e5
-# lock-hash: 6fbba7a08a77   packages: 360
+# Source spec: envs/astro.yaml   Built: 2026.12.19.132951   Builder: 1e2320b
+# lock-hash: b89452a3dd81   packages: 360
 # Regenerate with: ./builder/build-env.sh astro
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -177,7 +177,7 @@ libgcc 16.2.0
 libgdal-core 3.13.4
 libgfortran 16.2.0
 libgfortran5 16.2.0
-libglib 2.90.2
+libglib 2.90.3
 libgomp 16.2.0
 libgoogle-cloud 3.14.2
 libgoogle-cloud-storage 3.14.2
@@ -265,7 +265,7 @@ pillow 13.0.0
 pims 0.7
 pip 26.3.1
 pixman 0.46.4
-platformdirs 4.15.1
+platformdirs 4.16.0
 proj 9.9.1
 prometheus-cpp 1.3.0
 prompt-toolkit 3.0.53

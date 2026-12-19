@@ -1,6 +1,6 @@
 # psi4 — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/psi4.yaml   Built: 2026.12.16.030542   Builder: f07382c
-# lock-hash: da670e33ca1d   packages: 84
+# Source spec: envs/psi4.yaml   Built: 2026.12.19.133138   Builder: 1e2320b
+# lock-hash: 01a835757a8e   packages: 84
 # Regenerate with: ./builder/build-env.sh psi4
 _openmp_mutex 4.5
 annotated-types 0.8.0
@@ -60,7 +60,7 @@ packaging 26.4
 pcmsolver 1.2.3
 pint 0.26.2
 pip 26.3.1
-platformdirs 4.15.1
+platformdirs 4.16.0
 psi4 1.11
 psutil 7.2.2
 pugixml 1.15

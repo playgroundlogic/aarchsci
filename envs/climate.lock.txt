@@ -1,6 +1,6 @@
 # climate — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/climate.yaml   Built: 2026.12.18.141109   Builder: 68580e5
-# lock-hash: 878d7491613f   packages: 277
+# Source spec: envs/climate.yaml   Built: 2026.12.19.133105   Builder: 1e2320b
+# lock-hash: bb9b820f9a63   packages: 277
 # Regenerate with: ./builder/build-env.sh climate
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -126,7 +126,7 @@ libgcc-ng 16.2.0
 libgfortran 16.2.0
 libgfortran5 16.2.0
 libgl 1.7.1
-libglib 2.90.2
+libglib 2.90.3
 libglu 9.0.3
 libglvnd 1.7.1
 libglx 1.7.1
@@ -208,7 +208,7 @@ pillow 13.0.0
 pint 0.26.2
 pip 26.3.1
 pixman 0.46.4
-platformdirs 4.15.1
+platformdirs 4.16.0
 pluggy 1.7.0
 pooch 1.9.0
 proj 9.9.1

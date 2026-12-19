@@ -1,6 +1,6 @@
 # r — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/r.yaml   Built: 2026.12.18.141107   Builder: 68580e5
-# lock-hash: 02eb106c109c   packages: 324
+# Source spec: envs/r.yaml   Built: 2026.12.19.132951   Builder: 1e2320b
+# lock-hash: 1d8813b5d42d   packages: 324
 # Regenerate with: ./builder/build-env.sh r
 _openmp_mutex 4.5
 _r-mutex 1.0.1
@@ -249,7 +249,7 @@ r-proxy 0.4_29
 r-ps 1.9.3
 r-purrr 1.2.2
 r-r6 2.6.1
-r-ragg 1.5.2
+r-ragg 1.6.0
 r-randomforest 4.7_1.2
 r-rappdirs 0.3.4
 r-rcolorbrewer 1.1_3

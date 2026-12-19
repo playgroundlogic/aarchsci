@@ -1,6 +1,6 @@
 # viz — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/viz.yaml   Built: 2026.12.18.141106   Builder: 68580e5
-# lock-hash: f4e26d17c7f6   packages: 247
+# Source spec: envs/viz.yaml   Built: 2026.12.19.132952   Builder: 1e2320b
+# lock-hash: d78f26fee78a   packages: 247
 # Regenerate with: ./builder/build-env.sh viz
 _openmp_mutex 4.5
 aiohappyeyeballs 2.7.1
@@ -87,7 +87,7 @@ libgfortran 16.2.0
 libgfortran5 16.2.0
 libgl 1.7.1
 libgl-devel 1.7.1
-libglib 2.90.2
+libglib 2.90.3
 libglu 9.0.3
 libglvnd 1.7.1
 libglx 1.7.1
