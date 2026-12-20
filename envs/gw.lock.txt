@@ -1,6 +1,6 @@
 # gw — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/gw.yaml   Built: 2026.12.19.132950   Builder: 1e2320b
-# lock-hash: bb7f25d0b220   packages: 235
+# Source spec: envs/gw.yaml   Built: 2026.12.20.134437   Builder: 65e10dc
+# lock-hash: 2791596c883a   packages: 235
 # Regenerate with: ./builder/build-env.sh gw
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -83,7 +83,7 @@ jplephem 2.24
 jq 1.8.2
 keyutils 1.6.3
 kiwisolver 1.5.1
-krb5 1.22.3
+krb5 1.22.5
 lal 8.0.1
 lalapps 11.0.0
 lalburst 3.0.1
@@ -207,7 +207,7 @@ pytz 2026.6
 pyyaml 6.0.5
 qhull 2020.2
 readline 8.3
-regex 2026.12.10
+regex 2026.12.19
 requests 2.34.2
 s2n 1.7.15
 safe-netrc 1.0.1
@@ -215,7 +215,7 @@ scipy 1.16.3
 scitokens 1.9.7
 setuptools 84.2.1
 six 1.17.0
-soupsieve 4.1.5
+soupsieve 4.1.6
 tenacity 9.2.1
 tk 8.6.13
 tqdm 4.70.2

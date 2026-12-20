@@ -1,6 +1,6 @@
 # climate — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/climate.yaml   Built: 2026.12.19.133105   Builder: 1e2320b
-# lock-hash: bb9b820f9a63   packages: 277
+# Source spec: envs/climate.yaml   Built: 2026.12.20.134434   Builder: 65e10dc
+# lock-hash: 2145bf1aa4d2   packages: 277
 # Regenerate with: ./builder/build-env.sh climate
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -92,7 +92,7 @@ jasper 4.2.9
 jinja2 3.1.6
 keyutils 1.6.3
 kiwisolver 1.5.1
-krb5 1.22.3
+krb5 1.22.5
 lazy-importer 0.1.0
 lcms2 2.20
 ld_impl_linux-aarch64 2.46.1
@@ -133,7 +133,7 @@ libglx 1.7.1
 libgomp 16.2.0
 libgoogle-cloud 3.14.2
 libgoogle-cloud-storage 3.14.2
-libgrpc 1.85.4
+libgrpc 1.85.5
 libharfbuzz 15.2.0
 libharfbuzz-devel 15.2.0
 libiconv 1.18

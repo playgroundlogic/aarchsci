@@ -1,6 +1,6 @@
 # pointcloud — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pointcloud.yaml   Built: 2026.12.18.141106   Builder: 68580e5
-# lock-hash: 5b11f3f74588   packages: 231
+# Source spec: envs/pointcloud.yaml   Built: 2026.12.20.134437   Builder: 65e10dc
+# lock-hash: 8668496535a7   packages: 231
 # Regenerate with: ./builder/build-env.sh pointcloud
 _openmp_mutex 4.5
 affine 3.0.1
@@ -56,7 +56,7 @@ icu 79.1
 imageio 2.38.2
 json-c 0.19
 keyutils 1.6.3
-krb5 1.22.3
+krb5 1.22.5
 laspy 2.7.0
 lazrs-python 0.9.0
 lazy-loader 0.6
@@ -105,7 +105,7 @@ libgfortran 16.2.0
 libgfortran5 16.2.0
 libgoogle-cloud 3.14.2
 libgoogle-cloud-storage 3.14.2
-libgrpc 1.85.4
+libgrpc 1.85.5
 libhwloc 2.15.0
 libhwy 1.4.0
 libiconv 1.18

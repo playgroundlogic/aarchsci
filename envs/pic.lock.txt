@@ -1,6 +1,6 @@
 # pic — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pic.yaml   Built: 2026.12.19.132955   Builder: 1e2320b
-# lock-hash: 6c603a92d3c5   packages: 148
+# Source spec: envs/pic.yaml   Built: 2026.12.20.134437   Builder: 65e10dc
+# lock-hash: c5797cdcc1b5   packages: 148
 # Regenerate with: ./builder/build-env.sh pic
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -47,7 +47,7 @@ hdf5 2.3.0
 icu 79.1
 keyutils 1.6.3
 kiwisolver 1.5.1
-krb5 1.22.3
+krb5 1.22.5
 lapackpp 2025.05.28
 lcms2 2.20
 ld_impl_linux-aarch64 2.46.1
