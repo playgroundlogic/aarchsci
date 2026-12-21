@@ -1,6 +1,6 @@
 # hep — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/hep.yaml   Built: 2026.12.20.134434   Builder: 65e10dc
-# lock-hash: 374135d5aa3f   packages: 355
+# Source spec: envs/hep.yaml   Built: 2026.12.21.170444   Builder: a8bde60
+# lock-hash: f8414cdaa5fa   packages: 355
 # Regenerate with: ./builder/build-env.sh hep
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -101,7 +101,7 @@ gmp 6.3.0
 graphite2 1.3.15
 graphviz 14.1.2
 gsl 2.8
-gsoap 2.8.123
+gsoap 2.8.148
 gtest 1.18.0
 gtk3 3.24.52
 gts 0.7.6
@@ -219,7 +219,7 @@ libtiff 4.7.2
 libuuid 2.42.4
 libwebp-base 1.6.0
 libxcb 1.17.0
-libxcrypt 4.4.38
+libxcrypt 4.5.2
 libxkbcommon 1.13.3
 libxml2 2.15.4
 libxml2-16 2.15.4
@@ -294,9 +294,9 @@ root-tutorials 6.42.02
 root_base 6.42.02
 root_cxx_standard 23
 rpds-py 2026.9.1
-s2n 1.7.15
+s2n 1.7.16
 scipy 1.18.1
-scitokens-cpp 1.4.0
+scitokens-cpp 1.4.1
 send2trash 2.2.0
 siscone 3.1.3
 siscone-devel 3.1.3

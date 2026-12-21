@@ -1,6 +1,6 @@
 # quantum — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/quantum.yaml   Built: 2026.12.20.134644   Builder: 65e10dc
-# lock-hash: 410298f2668b   packages: 157
+# Source spec: envs/quantum.yaml   Built: 2026.12.21.170444   Builder: a8bde60
+# lock-hash: abc4626501cf   packages: 157
 # Regenerate with: ./builder/build-env.sh quantum
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -136,7 +136,7 @@ qutip 5.4.0
 readline 8.3
 requests 2.32.5
 rustworkx 0.18.1
-s2n 1.7.15
+s2n 1.7.16
 scikit-learn 1.10.0
 scipy 1.18.1
 setuptools 84.2.1

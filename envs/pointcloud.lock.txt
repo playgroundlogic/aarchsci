@@ -1,6 +1,6 @@
 # pointcloud — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pointcloud.yaml   Built: 2026.12.20.134437   Builder: 65e10dc
-# lock-hash: 8668496535a7   packages: 231
+# Source spec: envs/pointcloud.yaml   Built: 2026.12.21.170443   Builder: a8bde60
+# lock-hash: 675f3337043c   packages: 231
 # Regenerate with: ./builder/build-env.sh pointcloud
 _openmp_mutex 4.5
 affine 3.0.1
@@ -53,7 +53,7 @@ glog 0.7.1
 gmp 6.3.0
 hdf5 2.3.0
 icu 79.1
-imageio 2.38.2
+imageio 2.39.0
 json-c 0.19
 keyutils 1.6.3
 krb5 1.22.5
@@ -166,7 +166,7 @@ libutf8proc 2.12.0
 libuuid 2.42.4
 libwebp-base 1.6.0
 libxcb 1.17.0
-libxcrypt 4.4.38
+libxcrypt 4.5.2
 libxml2 2.15.4
 libxml2-16 2.15.4
 libxml2-devel 2.15.4
@@ -209,7 +209,7 @@ rdma-core 66.0
 re2 2026.12.08
 readline 8.3
 richdem 2.4.3
-s2n 1.7.15
+s2n 1.7.16
 scikit-image 0.26.0
 scipy 1.18.1
 setuptools 84.2.1

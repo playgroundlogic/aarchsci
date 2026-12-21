@@ -1,6 +1,6 @@
 # comp-chem — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/comp-chem.yaml   Built: 2026.12.20.134436   Builder: 65e10dc
-# lock-hash: cabe43cdcb68   packages: 212
+# Source spec: envs/comp-chem.yaml   Built: 2026.12.21.170444   Builder: a8bde60
+# lock-hash: 04648f275e3b   packages: 212
 # Regenerate with: ./builder/build-env.sh comp-chem
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -121,7 +121,7 @@ libuuid 2.42.4
 libwebp-base 1.6.0
 libxc-c 7.2.1
 libxcb 1.17.0
-libxcrypt 4.4.38
+libxcrypt 4.5.2
 libxml2 2.15.4
 libxml2-16 2.15.4
 libzip 1.12.1

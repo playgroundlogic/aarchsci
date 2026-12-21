@@ -1,6 +1,6 @@
 # viz — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/viz.yaml   Built: 2026.12.20.134646   Builder: 65e10dc
-# lock-hash: 8e3179022b1f   packages: 247
+# Source spec: envs/viz.yaml   Built: 2026.12.21.170446   Builder: a8bde60
+# lock-hash: 4ca4093ad792   packages: 247
 # Regenerate with: ./builder/build-env.sh viz
 _openmp_mutex 4.5
 aiohappyeyeballs 2.7.1
@@ -153,7 +153,7 @@ libvpx 1.17.0
 libvulkan-loader 1.4.370.0
 libwebp-base 1.6.0
 libxcb 1.17.0
-libxcrypt 4.4.38
+libxcrypt 4.5.2
 libxfont2 2.0.10
 libxkbcommon 1.13.3
 libxkbfile 1.2.0
