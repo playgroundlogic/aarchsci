@@ -1,9 +1,9 @@
 # cp2k — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/cp2k.yaml   Built: 2026.12.21.170443   Builder: a8bde60
-# lock-hash: ccdb23e8eb1c   packages: 114
+# Source spec: envs/cp2k.yaml   Built: 2026.12.22.151307   Builder: 3bd68bf
+# lock-hash: d651f4d28e54   packages: 114
 # Regenerate with: ./builder/build-env.sh cp2k
 _openmp_mutex 4.5
-aws-c-auth 1.1.0
+aws-c-auth 1.2.1
 aws-c-cal 1.0.0
 aws-c-common 1.0.7
 aws-c-compression 1.0.0
@@ -58,7 +58,7 @@ libint-fortran 2.14.1
 liblapack 3.11.0
 liblzma 5.8.5
 libmpdec 4.0.0
-libnghttp2 1.71.0
+libnghttp2 1.72.0
 libnl 3.11.0
 libopenblas 0.3.34
 libpmix 5.0.11

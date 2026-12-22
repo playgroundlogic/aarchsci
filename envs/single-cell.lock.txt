@@ -1,6 +1,6 @@
 # single-cell — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/single-cell.yaml   Built: 2026.12.21.170444   Builder: a8bde60
-# lock-hash: 054ff13d3c32   packages: 542
+# Source spec: envs/single-cell.yaml   Built: 2026.12.22.151308   Builder: 3bd68bf
+# lock-hash: 516daf58fcb2   packages: 542
 # Regenerate with: ./builder/build-env.sh single-cell
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -107,7 +107,7 @@ gxx_impl_linux-aarch64 16.2.0
 gxx_linux-aarch64 16.2.0
 h5py 3.16.0
 hdf5 2.2.0
-hypothesis 6.177.1
+hypothesis 6.177.3
 icu 78.3
 idna 3.22
 igraph 1.0.1
@@ -183,7 +183,7 @@ libleidenalg 0.13.0
 liblzma 5.8.5
 libmpdec 4.0.0
 libnanoarrow 0.9.0
-libnghttp2 1.71.0
+libnghttp2 1.72.0
 libnsl 2.0.1
 libopenblas 0.3.34
 libopentelemetry-cpp 1.30.0
@@ -228,7 +228,7 @@ lz4-c 1.10.0
 lzo 2.10
 make 4.4.1
 mapclassify 2.11.0
-markdown-it-py 4.3.0
+markdown-it-py 4.4.0
 markupsafe 3.0.4
 matplotlib-base 3.11.2
 matplotlib-scalebar 0.9.0
@@ -401,7 +401,7 @@ r-plotly 4.12.1
 r-plyr 1.8.9
 r-png 0.1_9
 r-polyclip 1.10_7
-r-progressr 1.1.0
+r-progressr 1.2.0
 r-promises 1.5.0
 r-purrr 1.2.2
 r-r6 2.6.1
@@ -500,7 +500,7 @@ sysroot_linux-aarch64 2.39
 tbb 2023.2.0
 tblib 3.2.2
 tcm 1.6.0
-texttable 1.7.5
+texttable 1.7.6
 threadpoolctl 3.8.0
 tifffile 2026.11.26
 tk 8.6.13
