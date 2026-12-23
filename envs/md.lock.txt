@@ -1,6 +1,6 @@
 # md — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/md.yaml   Built: 2026.12.22.151309   Builder: 3bd68bf
-# lock-hash: 52d23c8e8d07   packages: 250
+# Source spec: envs/md.yaml   Built: 2026.12.23.150743   Builder: 5c94689
+# lock-hash: d718795885ec   packages: 250
 # Regenerate with: ./builder/build-env.sh md
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -125,7 +125,7 @@ libopenblas 0.3.34
 libpmix 5.0.8
 libpnetcdf 1.15.0
 libpng 1.6.59
-libpsl 0.23.1
+libpsl 0.23.3
 libpython 3.14.10
 libraqm 0.11.0
 libsanitizer 14.4.0
@@ -200,7 +200,7 @@ py-cpuinfo 9.0.0
 pydantic 2.14.4
 pydantic-core 2.50.5
 pyedr 0.8.0
-pygments 2.21.0
+pygments 2.21.1
 pyparsing 3.3.4
 pytables 3.11.1
 python 3.14.10

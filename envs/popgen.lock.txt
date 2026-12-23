@@ -1,6 +1,6 @@
 # popgen — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/popgen.yaml   Built: 2026.12.22.151307   Builder: 3bd68bf
-# lock-hash: 6c142ea11f6a   packages: 222
+# Source spec: envs/popgen.yaml   Built: 2026.12.23.150545   Builder: 5c94689
+# lock-hash: 755f64d31fb5   packages: 222
 # Regenerate with: ./builder/build-env.sh popgen
 _openmp_mutex 4.5
 attrs 26.1.0
@@ -122,7 +122,7 @@ libopentelemetry-cpp-headers 1.30.0
 libparquet 26.0.1
 libpng 1.6.59
 libprotobuf 7.35.1
-libpsl 0.23.1
+libpsl 0.23.3
 libpython 3.14.11
 libraqm 0.11.0
 libre2-11 2026.12.08

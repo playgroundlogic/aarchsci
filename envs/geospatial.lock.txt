@@ -1,6 +1,6 @@
 # geospatial — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/geospatial.yaml   Built: 2026.12.22.151308   Builder: 3bd68bf
-# lock-hash: 0046191d7b5b   packages: 108
+# Source spec: envs/geospatial.yaml   Built: 2026.12.23.150801   Builder: 5c94689
+# lock-hash: 14a2606d0899   packages: 108
 # Regenerate with: ./builder/build-env.sh geospatial
 _openmp_mutex 4.5
 affine 3.0.1
@@ -58,7 +58,7 @@ libnghttp2 1.72.0
 libnsl 2.0.1
 libopenblas 0.3.34
 libpng 1.6.59
-libpsl 0.23.1
+libpsl 0.23.3
 libpython 3.14.11
 librttopo 1.1.0
 libspatialite 5.1.0

@@ -1,6 +1,6 @@
 # neuroimaging — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/neuroimaging.yaml   Built: 2026.12.22.151307   Builder: 3bd68bf
-# lock-hash: 812dafce1093   packages: 269
+# Source spec: envs/neuroimaging.yaml   Built: 2026.12.23.150538   Builder: 5c94689
+# lock-hash: 736a3bee0b63   packages: 269
 # Regenerate with: ./builder/build-env.sh neuroimaging
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -142,7 +142,7 @@ libopentelemetry-cpp-headers 1.30.0
 libparquet 26.0.1
 libpng 1.6.59
 libprotobuf 7.35.1
-libpsl 0.23.1
+libpsl 0.23.3
 libpython 3.14.10
 libraqm 0.11.0
 libre2-11 2026.12.08
@@ -206,7 +206,7 @@ pyarrow-core 26.0.1
 pydantic 2.14.4
 pydantic-core 2.50.5
 pydot 1.2.4
-pygments 2.21.0
+pygments 2.21.1
 pyparsing 3.3.4
 pytest 9.2.0
 python 3.14.10

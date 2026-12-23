@@ -1,6 +1,6 @@
 # hep — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/hep.yaml   Built: 2026.12.22.151307   Builder: 3bd68bf
-# lock-hash: e77b3e118fa9   packages: 355
+# Source spec: envs/hep.yaml   Built: 2026.12.23.150540   Builder: 5c94689
+# lock-hash: 0788b8f7b8e4   packages: 355
 # Regenerate with: ./builder/build-env.sh hep
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -204,7 +204,7 @@ libpango 1.58.3
 libpango-devel 1.58.3
 libpciaccess 0.19
 libpng 1.6.59
-libpsl 0.23.1
+libpsl 0.23.3
 libpython 3.14.11
 libraqm 0.11.0
 librsvg 2.62.4
@@ -267,7 +267,7 @@ pthread-stubs 0.4
 ptyprocess 0.7.0
 pure_eval 0.2.4
 pycparser 3.12
-pygments 2.21.0
+pygments 2.21.1
 pyparsing 3.3.4
 pythia8 8.318
 python 3.14.11
