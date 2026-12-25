@@ -1,6 +1,6 @@
 # hep — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/hep.yaml   Built: 2026.12.24.150329   Builder: e3d985c
-# lock-hash: 2f53c4df911a   packages: 355
+# Source spec: envs/hep.yaml   Built: 2026.12.25.150122   Builder: fabd0d3
+# lock-hash: 53a37ae28936   packages: 355
 # Regenerate with: ./builder/build-env.sh hep
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -293,7 +293,7 @@ root-openui5 1.152.0
 root-tutorials 6.42.02
 root_base 6.42.02
 root_cxx_standard 23
-rpds-py 2026.9.1
+rpds-py 2026.12.2
 s2n 1.7.16
 scipy 1.18.1
 scitokens-cpp 1.4.1
