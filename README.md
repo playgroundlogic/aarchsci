@@ -133,7 +133,7 @@ neither moves; comparing one against the other just looks like a mismatch when i
 | [`tomography`](envs/tomography.yaml) | 89 | ASTRA (CPU) + TomoPy, scikit-image, tifffile — CT reconstruction |
 | [`psi4`](envs/psi4.yaml) | 84 | Psi4 — correlated-wavefunction molecular quantum chemistry (HF, DFT, MP2, CC) |
 | [`nlp`](envs/nlp.yaml) | 91 | spaCy + the packaged `en_core_web_sm` pipeline — NLP, no model download |
-| [`gw`](envs/gw.yaml) | 238 | Bilby, LALSuite, PyCBC — gravitational-wave parameter estimation (python 3.13) |
+| [`gw`](envs/gw.yaml) | 235 | Bilby, LALSuite, PyCBC — gravitational-wave parameter estimation (python 3.13) |
 
 `dft`, `md`, `fem-cfd` and `cfd-fv` are the MPI-parallel envs, so their verification goes
 further than the others': the smoke tests run the same calculation serially and again under
