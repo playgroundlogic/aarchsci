@@ -1,6 +1,6 @@
 # hep — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/hep.yaml   Built: 2026.12.25.150122   Builder: fabd0d3
-# lock-hash: 53a37ae28936   packages: 355
+# Source spec: envs/hep.yaml   Built: 2026.12.27.144946   Builder: f7cea5e
+# lock-hash: eadbd0ea9161   packages: 355
 # Regenerate with: ./builder/build-env.sh hep
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -17,7 +17,7 @@ atk-1.0 2.38.0
 attrs 26.1.0
 awkward 2.16.0
 awkward-cpp 60
-aws-c-auth 1.1.0
+aws-c-auth 1.2.1
 aws-c-cal 1.0.0
 aws-c-common 1.0.7
 aws-c-compression 1.0.0
@@ -107,7 +107,7 @@ gtk3 3.24.52
 gts 0.7.6
 gxx_impl_linux-aarch64 16.2.0
 h11 0.16.0
-hdf5 2.3.0
+hdf5 2.3.1
 hepmc2 2.06.11
 hepmc3 3.3.1
 hicolor-icon-theme 0.17
@@ -312,7 +312,7 @@ tornado 6.6.2
 tqdm 4.70.2
 traitlets 5.16.1
 truststore 0.10.5
-turbohtml 1.17.5
+turbohtml 1.18.1
 typing-extensions 4.16.0
 typing_extensions 4.16.0
 typing_utils 0.1.0

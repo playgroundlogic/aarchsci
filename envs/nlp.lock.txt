@@ -1,6 +1,6 @@
 # nlp — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/nlp.yaml   Built: 2026.12.24.150327   Builder: e3d985c
-# lock-hash: 51cf5b13c21e   packages: 91
+# Source spec: envs/nlp.yaml   Built: 2026.12.27.144945   Builder: f7cea5e
+# lock-hash: d5afd810a041   packages: 91
 # Regenerate with: ./builder/build-env.sh nlp
 _openmp_mutex 4.5
 annotated-doc 0.0.7
@@ -81,7 +81,7 @@ thinc 10.0.0
 tk 8.6.13
 tqdm 4.70.2
 truststore 0.10.5
-typer 0.29.5
+typer 0.30.1
 typer-slim 0.24.0
 typing-extensions 4.16.0
 typing-inspection 0.4.5
