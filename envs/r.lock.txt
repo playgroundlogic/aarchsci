@@ -1,6 +1,6 @@
 # r — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/r.yaml   Built: 2026.12.24.150327   Builder: e3d985c
-# lock-hash: 15b3456b4ae4   packages: 324
+# Source spec: envs/r.yaml   Built: 2026.12.28.180405   Builder: 901031d
+# lock-hash: c75432c3a767   packages: 324
 # Regenerate with: ./builder/build-env.sh r
 _openmp_mutex 4.5
 _r-mutex 1.0.1
@@ -35,7 +35,7 @@ font-ttf-dejavu-sans-mono 2.37
 font-ttf-inconsolata 3.000
 font-ttf-source-code-pro 2.038
 font-ttf-ubuntu 0.83
-fontconfig 2.18.4
+fontconfig 2.19.0
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
 freexl 2.0.0

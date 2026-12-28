@@ -1,6 +1,6 @@
 # comp-chem — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/comp-chem.yaml   Built: 2026.12.24.150329   Builder: e3d985c
-# lock-hash: 9b9c68666c3b   packages: 212
+# Source spec: envs/comp-chem.yaml   Built: 2026.12.28.180407   Builder: 901031d
+# lock-hash: 8c7e0c270d69   packages: 212
 # Regenerate with: ./builder/build-env.sh comp-chem
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -32,7 +32,7 @@ font-ttf-dejavu-sans-mono 2.37
 font-ttf-inconsolata 3.000
 font-ttf-source-code-pro 2.038
 font-ttf-ubuntu 0.83
-fontconfig 2.18.4
+fontconfig 2.19.0
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
 fonttools 4.69.1

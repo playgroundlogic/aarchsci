@@ -1,6 +1,6 @@
 # structbio — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/structbio.yaml   Built: 2026.12.23.150538   Builder: 5c94689
-# lock-hash: 1e29626d7fc3   packages: 114
+# Source spec: envs/structbio.yaml   Built: 2026.12.28.180404   Builder: 901031d
+# lock-hash: bf4a2f68c3b4   packages: 114
 # Regenerate with: ./builder/build-env.sh structbio
 _openmp_mutex 4.5
 biopython 1.88
@@ -18,7 +18,7 @@ font-ttf-dejavu-sans-mono 2.37
 font-ttf-inconsolata 3.000
 font-ttf-source-code-pro 2.038
 font-ttf-ubuntu 0.83
-fontconfig 2.18.4
+fontconfig 2.19.0
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
 fonttools 4.69.1

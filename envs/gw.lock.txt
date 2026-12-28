@@ -1,6 +1,6 @@
 # gw — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/gw.yaml   Built: 2026.12.27.144946   Builder: f7cea5e
-# lock-hash: d20843de3c6c   packages: 235
+# Source spec: envs/gw.yaml   Built: 2026.12.28.180403   Builder: 901031d
+# lock-hash: 0627f006bc7d   packages: 235
 # Regenerate with: ./builder/build-env.sh gw
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -55,7 +55,7 @@ font-ttf-dejavu-sans-mono 2.37
 font-ttf-inconsolata 3.000
 font-ttf-source-code-pro 2.038
 font-ttf-ubuntu 0.83
-fontconfig 2.18.4
+fontconfig 2.19.0
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
 fonttools 4.69.1
@@ -207,7 +207,7 @@ pytz 2026.6
 pyyaml 6.0.5
 qhull 2020.2
 readline 8.3
-regex 2026.12.25
+regex 2026.12.31
 requests 2.34.2
 s2n 1.7.16
 safe-netrc 1.0.1

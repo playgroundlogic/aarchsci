@@ -1,6 +1,6 @@
 # geoscience — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/geoscience.yaml   Built: 2026.12.19.132951   Builder: 1e2320b
-# lock-hash: ba3e75bfe0f9   packages: 104
+# Source spec: envs/geoscience.yaml   Built: 2026.12.28.180404   Builder: 901031d
+# lock-hash: fefe5111fb31   packages: 104
 # Regenerate with: ./builder/build-env.sh geoscience
 _openmp_mutex 4.5
 brotli 1.2.1
@@ -18,7 +18,7 @@ font-ttf-dejavu-sans-mono 2.37
 font-ttf-inconsolata 3.000
 font-ttf-source-code-pro 2.038
 font-ttf-ubuntu 0.83
-fontconfig 2.18.4
+fontconfig 2.19.0
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
 fonttools 4.69.1

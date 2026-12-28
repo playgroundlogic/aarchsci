@@ -1,6 +1,6 @@
 # quantum — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/quantum.yaml   Built: 2026.12.27.144946   Builder: f7cea5e
-# lock-hash: 3a49651b644c   packages: 157
+# Source spec: envs/quantum.yaml   Built: 2026.12.28.180443   Builder: 901031d
+# lock-hash: e38b940371de   packages: 157
 # Regenerate with: ./builder/build-env.sh quantum
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -37,7 +37,7 @@ font-ttf-dejavu-sans-mono 2.37
 font-ttf-inconsolata 3.000
 font-ttf-source-code-pro 2.038
 font-ttf-ubuntu 0.83
-fontconfig 2.18.4
+fontconfig 2.19.0
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
 fonttools 4.69.1
@@ -118,7 +118,7 @@ pixman 0.46.4
 psutil 7.2.2
 pthread-stubs 0.4
 pubchempy 1.0.5
-pylatexenc 2.11
+pylatexenc 2.12
 pyparsing 3.3.4
 python 3.14.11
 python-dateutil 4.0.0

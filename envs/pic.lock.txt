@@ -1,12 +1,12 @@
 # pic — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pic.yaml   Built: 2026.12.27.144949   Builder: f7cea5e
-# lock-hash: a57344c0b045   packages: 148
+# Source spec: envs/pic.yaml   Built: 2026.12.28.180409   Builder: 901031d
+# lock-hash: d8410b6d5b3d   packages: 148
 # Regenerate with: ./builder/build-env.sh pic
 _openmp_mutex 4.5
 _python_abi3_support 1.0
 adios2 2.12.1
 amrex 26.12
-annotated-types 0.8.0
+annotated-types 0.9.0
 aws-c-auth 1.2.1
 aws-c-cal 1.0.0
 aws-c-common 1.0.7
@@ -34,7 +34,7 @@ font-ttf-dejavu-sans-mono 2.37
 font-ttf-inconsolata 3.000
 font-ttf-source-code-pro 2.038
 font-ttf-ubuntu 0.83
-fontconfig 2.18.4
+fontconfig 2.19.0
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
 fonttools 4.69.1

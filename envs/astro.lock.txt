@@ -1,11 +1,11 @@
 # astro — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/astro.yaml   Built: 2026.12.25.150121   Builder: fabd0d3
-# lock-hash: 37e173a69bf9   packages: 360
+# Source spec: envs/astro.yaml   Built: 2026.12.28.180407   Builder: 901031d
+# lock-hash: 03e969d9000b   packages: 360
 # Regenerate with: ./builder/build-env.sh astro
 _openmp_mutex 4.5
 _python_abi3_support 1.0
 affine 3.0.1
-aiobotocore 3.10.0
+aiobotocore 3.11.0
 aiofiles 25.1.0
 aioftp 0.28.0
 aiohappyeyeballs 2.7.1
@@ -49,7 +49,7 @@ beautifulsoup4 4.15.0
 bleach 6.4.0
 blosc 1.21.7
 bokeh 3.10.2
-botocore 1.43.117
+botocore 1.44.23
 bottleneck 1.6.1
 bqplot 0.13.1
 bqscales 0.3.7
@@ -82,7 +82,7 @@ dask 2026.11.0
 dask-core 2026.11.0
 dask-image 2026.5.0
 dbus 1.16.2
-debugpy 1.8.22
+debugpy 1.8.23
 distributed 2026.11.0
 donfig 0.8.1.post1
 drms 0.9.1
@@ -92,7 +92,7 @@ font-ttf-dejavu-sans-mono 2.37
 font-ttf-inconsolata 3.000
 font-ttf-source-code-pro 2.038
 font-ttf-ubuntu 0.83
-fontconfig 2.18.4
+fontconfig 2.19.0
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
 fonttools 4.69.1

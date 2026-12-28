@@ -1,6 +1,6 @@
 # single-cell — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/single-cell.yaml   Built: 2026.12.26.142356   Builder: ed5628a
-# lock-hash: 3db9531b85ce   packages: 542
+# Source spec: envs/single-cell.yaml   Built: 2026.12.28.180403   Builder: 901031d
+# lock-hash: 945d4a70d089   packages: 542
 # Regenerate with: ./builder/build-env.sh single-cell
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -9,7 +9,7 @@ aiohappyeyeballs 2.7.1
 aiohttp 3.14.5
 aiosignal 1.4.0
 anndata 0.14.0
-annotated-types 0.8.0
+annotated-types 0.9.0
 annsel 0.1.2
 aom 3.15.3
 arpack 3.9.1
@@ -78,7 +78,7 @@ font-ttf-dejavu-sans-mono 2.37
 font-ttf-inconsolata 3.000
 font-ttf-source-code-pro 2.038
 font-ttf-ubuntu 0.83
-fontconfig 2.18.4
+fontconfig 2.19.0
 fonts-conda-ecosystem 1
 fonts-conda-forge 1
 fonttools 4.69.1
@@ -107,7 +107,7 @@ gxx_impl_linux-aarch64 16.2.0
 gxx_linux-aarch64 16.2.0
 h5py 3.16.0
 hdf5 2.2.0
-hypothesis 6.177.4
+hypothesis 6.178.0
 icu 78.3
 idna 3.22
 igraph 1.0.1
@@ -302,7 +302,7 @@ pyproj 3.8.0
 pytest 9.2.0
 python 3.14.10
 python-dateutil 4.0.0
-python-dotenv 1.2.4
+python-dotenv 1.2.5
 python-gil 3.14.11
 python-igraph 1.0.0
 python-tzdata 2026.6
