@@ -1,6 +1,6 @@
 # neuroimaging — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/neuroimaging.yaml   Built: 2026.12.28.180403   Builder: 901031d
-# lock-hash: 1fb19d68a026   packages: 269
+# Source spec: envs/neuroimaging.yaml   Built: 2026.12.29.155837   Builder: 15dbc08
+# lock-hash: 6a2ab82cb103   packages: 269
 # Regenerate with: ./builder/build-env.sh neuroimaging
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -245,7 +245,7 @@ tomli 2.5.0
 tqdm 4.70.2
 traits 7.3.0
 trx-python 0.5.0
-typer 0.30.1
+typer 0.30.3
 typing-extensions 4.16.0
 typing-inspection 0.4.5
 typing_extensions 4.16.0

@@ -1,6 +1,6 @@
 # geo-ml — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/geo-ml.yaml   Built: 2026.12.28.180405   Builder: 901031d
-# lock-hash: a07fcbef3073   packages: 369
+# Source spec: envs/geo-ml.yaml   Built: 2026.12.29.155838   Builder: 15dbc08
+# lock-hash: b503dad35717   packages: 369
 # Regenerate with: ./builder/build-env.sh geo-ml
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -59,7 +59,7 @@ coin-or-cbc 2.10.13
 coin-or-cgl 0.60.10
 coin-or-clp 1.17.11
 coin-or-osi 0.108.12
-coin-or-utils 2.11.13
+coin-or-utils 2.11.14
 colorama 0.4.6
 colorcet 3.2.1
 comm 0.2.3

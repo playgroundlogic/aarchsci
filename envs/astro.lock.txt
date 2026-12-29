@@ -1,6 +1,6 @@
 # astro — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/astro.yaml   Built: 2026.12.28.180407   Builder: 901031d
-# lock-hash: 03e969d9000b   packages: 360
+# Source spec: envs/astro.yaml   Built: 2026.12.29.155835   Builder: 15dbc08
+# lock-hash: f86fa3bd8151   packages: 360
 # Regenerate with: ./builder/build-env.sh astro
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -21,7 +21,7 @@ asdf-wcs-schemas 0.5.0
 astropy 8.0.3
 astropy-base 8.0.3
 astropy-healpix 2.0.1
-astropy-iers-data 0.2026.12.14.0.39.43
+astropy-iers-data 0.2026.12.28.0.32.20
 astroquery 0.4.12
 asttokens 3.0.2
 attrs 26.1.0
