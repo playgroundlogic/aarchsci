@@ -1,6 +1,6 @@
 # astro — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/astro.yaml   Built: 2026.12.29.155835   Builder: 15dbc08
-# lock-hash: f86fa3bd8151   packages: 360
+# Source spec: envs/astro.yaml   Built: 2026.12.30.152545   Builder: 1033dbc
+# lock-hash: 1d05401f5a80   packages: 360
 # Regenerate with: ./builder/build-env.sh astro
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -316,7 +316,7 @@ snuggs 1.4.7
 sortedcontainers 2.4.0
 soupsieve 4.1.6
 specutils 2.5.0
-spiceypy 8.4.0
+spiceypy 8.5.0
 sqlite 3.55.0
 stack_data 0.6.3
 sunpy 8.0.1

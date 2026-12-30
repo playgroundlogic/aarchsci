@@ -1,6 +1,6 @@
 # viz — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/viz.yaml   Built: 2026.12.28.180556   Builder: 901031d
-# lock-hash: dff3b6f9e2ad   packages: 247
+# Source spec: envs/viz.yaml   Built: 2026.12.30.152549   Builder: 1033dbc
+# lock-hash: ec33571a593e   packages: 247
 # Regenerate with: ./builder/build-env.sh viz
 _openmp_mutex 4.5
 aiohappyeyeballs 2.7.1
@@ -210,7 +210,7 @@ tcm 1.6.0
 tk 8.6.13
 typing_extensions 4.16.0
 tzdata 2026e
-utfcpp 5.0.1
+utfcpp 5.0.2
 viskores 1.1.0
 vtk-base 9.7.2
 vtk-io-ffmpeg 9.7.2

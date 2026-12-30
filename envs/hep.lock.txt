@@ -1,11 +1,11 @@
 # hep — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/hep.yaml   Built: 2026.12.29.155841   Builder: 15dbc08
-# lock-hash: fe29f60f63d2   packages: 356
+# Source spec: envs/hep.yaml   Built: 2026.12.30.152547   Builder: 1033dbc
+# lock-hash: 4c63aa7c6d48   packages: 356
 # Regenerate with: ./builder/build-env.sh hep
 _openmp_mutex 4.5
 _python_abi3_support 1.0
 adwaita-icon-theme 51.0
-anyio 4.16.0
+anyio 4.17.0
 argon2-cffi 25.1.0
 argon2-cffi-bindings 26.2.0
 arrow 1.4.0
