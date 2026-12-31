@@ -1,6 +1,6 @@
 # pathology — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/pathology.yaml   Built: 2026.12.28.180404   Builder: 901031d
-# lock-hash: 4e836a98dce5   packages: 216
+# Source spec: envs/pathology.yaml   Built: 2026.12.31.153535   Builder: c8825f8
+# lock-hash: b769c21e729a   packages: 216
 # Regenerate with: ./builder/build-env.sh pathology
 _openmp_mutex 4.5
 aom 3.15.3
@@ -32,7 +32,7 @@ c-ares 1.34.9
 c-blosc2 3.10.1
 ca-certificates 2026.11.20
 cairo 1.18.6
-charls 2.4.6
+charls 2.4.7
 click 8.5.1
 cloudpickle 3.1.3
 contourpy 1.4.0

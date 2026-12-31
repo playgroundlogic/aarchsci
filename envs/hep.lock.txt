@@ -1,6 +1,6 @@
 # hep — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/hep.yaml   Built: 2026.12.30.152547   Builder: 1033dbc
-# lock-hash: 4c63aa7c6d48   packages: 356
+# Source spec: envs/hep.yaml   Built: 2026.12.31.153539   Builder: c8825f8
+# lock-hash: 5147295ce072   packages: 356
 # Regenerate with: ./builder/build-env.sh hep
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -313,7 +313,7 @@ tornado 6.6.2
 tqdm 4.70.2
 traitlets 5.16.1
 truststore 0.10.5
-turbohtml 1.18.2
+turbohtml 1.19.0
 typing-extensions 4.16.0
 typing_extensions 4.16.0
 typing_utils 0.1.0

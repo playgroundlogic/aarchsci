@@ -1,6 +1,6 @@
 # single-cell — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/single-cell.yaml   Built: 2026.12.30.152546   Builder: 1033dbc
-# lock-hash: 36ac6a27fc1e   packages: 542
+# Source spec: envs/single-cell.yaml   Built: 2026.12.31.153539   Builder: c8825f8
+# lock-hash: 226a77be93f4   packages: 541
 # Regenerate with: ./builder/build-env.sh single-cell
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -50,7 +50,7 @@ cached-property 2.0.1
 cached_property 2.0.1
 cairo 1.18.6
 certifi 2026.11.20
-charls 2.4.6
+charls 2.4.7
 charset-normalizer 3.5.1
 click 8.5.1
 cloudpickle 3.1.3
@@ -377,7 +377,6 @@ r-labeling 0.4.3
 r-later 1.4.8
 r-lattice 0.23_1
 r-lazyeval 0.2.3
-r-leidenbase 0.1.36
 r-lifecycle 1.0.5
 r-listenv 1.2.0
 r-lmtest 0.9_40
@@ -500,7 +499,7 @@ sysroot_linux-aarch64 2.39
 tbb 2023.2.0
 tblib 3.2.2
 tcm 1.6.0
-texttable 1.7.7
+texttable 1.7.8
 threadpoolctl 3.8.0
 tifffile 2026.11.26
 tk 8.6.13
