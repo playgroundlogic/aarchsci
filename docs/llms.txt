@@ -150,7 +150,7 @@ verification is `Rscript /opt/aarchsci/smoke.R` and it is run the same way.
     finite-volume scheme holds uniform flow to machine zero even on skewed cells; a broken
     one does not. Note: conda-forge's su2 ships no meshes/tutorial cases and no pysu2
     binding, so the smoke test generates its own mesh and drives SU2_CFD as a binary).
-  - `optimization` (64 pkgs — HiGHS + highspy, SCIP + PySCIPOpt, CBC, scipy; linear and
+  - `optimization` (63 pkgs — HiGHS + highspy, SCIP + PySCIPOpt, CBC, scipy; linear and
     mixed-integer programming. Its own env rather than part of geo-ml because optimization
     is a cross-cutting METHOD, not a domain. Verification uses exact identities rather than
     tolerances: the LP optimum is a textbook value (36 exactly), the primal-dual gap must be
@@ -168,7 +168,7 @@ verification is `Rscript /opt/aarchsci/smoke.R` and it is run the same way.
     `ants` has no linux-aarch64 build at all and FSL/FreeSurfer/MRtrix3 are not on
     conda-forge, so registration-heavy and surface-based pipelines are out of reach;
     `templateflow` is excluded because it downloads atlases at runtime.)
-  - `single-cell` (542 pkgs — scanpy + anndata + leidenalg/python-igraph/umap-learn on
+  - `single-cell` (541 pkgs — scanpy + anndata + leidenalg/python-igraph/umap-learn on
     python 3.14, AND r-seurat 5.5 on R 4.5, in one image; single-cell transcriptomics in
     both ecosystems. Here because it is an ENVIRONMENT (DESIGN D5: the split with the
     sister project is artifact shape, not subject) — aarch.bio also ships a single-tool
