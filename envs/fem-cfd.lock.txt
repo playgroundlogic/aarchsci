@@ -1,6 +1,6 @@
 # fem-cfd — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/fem-cfd.yaml   Built: 2026.12.23.150539   Builder: 5c94689
-# lock-hash: cda86c5f3819   packages: 131
+# Source spec: envs/fem-cfd.yaml   Built: 2027.01.01.160121   Builder: b24a74c
+# lock-hash: 9e29e7895a56   packages: 131
 # Regenerate with: ./builder/build-env.sh fem-cfd
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -109,7 +109,7 @@ petsc4py 3.25.6
 pip 26.3.1
 pkg-config 0.29.2
 pugixml 1.15
-pycparser 3.12
+pycparser 3.13
 python 3.14.11
 python-gil 3.14.11
 python_abi 3.14

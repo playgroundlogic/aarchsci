@@ -1,15 +1,15 @@
 # optimization — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/optimization.yaml   Built: 2026.12.31.153538   Builder: c8825f8
-# lock-hash: 30bc7a5eb1ee   packages: 63
+# Source spec: envs/optimization.yaml   Built: 2027.01.01.160121   Builder: b24a74c
+# lock-hash: 1df3c31d5684   packages: 63
 # Regenerate with: ./builder/build-env.sh optimization
 _openmp_mutex 4.5
 ampl-asl 1.0.0
 bzip2 1.0.8
 ca-certificates 2026.11.20
 coin-or-cbc 2.10.13
-coin-or-cgl 0.60.10
-coin-or-clp 1.17.11
-coin-or-osi 0.108.12
+coin-or-cgl 0.60.11
+coin-or-clp 1.17.12
+coin-or-osi 0.108.13
 coin-or-utils 2.11.14
 gmp 6.3.0
 highs 1.16.1

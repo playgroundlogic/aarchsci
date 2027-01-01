@@ -1,6 +1,6 @@
 # astro — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/astro.yaml   Built: 2026.12.30.152545   Builder: 1033dbc
-# lock-hash: 1d05401f5a80   packages: 360
+# Source spec: envs/astro.yaml   Built: 2027.01.01.160121   Builder: b24a74c
+# lock-hash: 31249ca6539c   packages: 360
 # Regenerate with: ./builder/build-env.sh astro
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -278,7 +278,7 @@ py2vega 0.7.0
 pyarrow 26.0.1
 pyarrow-core 26.0.1
 pyavm 0.9.10
-pycparser 3.12
+pycparser 3.13
 pyerfa 2.0.1.5
 pygments 2.21.1
 pyparsing 3.3.4
@@ -337,7 +337,7 @@ uncompresspy 0.4.1
 unyt 3.2.0
 uriparser 1.0.3
 urllib3 2.8.1
-wcwidth 0.9.6
+wcwidth 0.9.7
 webencodings 0.6.1
 widgetsnbextension 4.0.16
 wrapt 2.5.2

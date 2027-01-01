@@ -1,6 +1,6 @@
 # hep — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/hep.yaml   Built: 2026.12.31.153539   Builder: c8825f8
-# lock-hash: 5147295ce072   packages: 356
+# Source spec: envs/hep.yaml   Built: 2027.01.01.160120   Builder: b24a74c
+# lock-hash: d1ed56dcd38e   packages: 356
 # Regenerate with: ./builder/build-env.sh hep
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -267,7 +267,7 @@ psutil 7.2.2
 pthread-stubs 0.4
 ptyprocess 0.7.0
 pure_eval 0.2.4
-pycparser 3.12
+pycparser 3.13
 pygments 2.21.1
 pyparsing 3.3.4
 pythia8 8.318
@@ -324,7 +324,7 @@ urllib3 2.8.1
 vdt 0.4.4
 vector 1.9.1
 wayland 1.26.0
-wcwidth 0.9.6
+wcwidth 0.9.7
 webcolors 26.12.1
 websocket-client 1.9.2
 xerces-c 3.3.0
