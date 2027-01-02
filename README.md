@@ -120,7 +120,7 @@ neither moves; comparing one against the other just looks like a mismatch when i
 | [`cfd-fv`](envs/cfd-fv.yaml) | 56 | SU2 (finite-volume CFD), OpenMPI, mpi4py — compressible/aerodynamic flow |
 | [`optimization`](envs/optimization.yaml) | 63 | HiGHS, SCIP, CBC + highspy/PySCIPOpt — LP & mixed-integer programming |
 | [`neuroimaging`](envs/neuroimaging.yaml) | 269 | AFNI, DIPY, nibabel, nilearn, nipype — volume-based fMRI & diffusion MRI |
-| [`single-cell`](envs/single-cell.yaml) | 541 | Scanpy + Seurat (both ecosystems), anndata, leidenalg, igraph, umap, scikit-misc — single-cell transcriptomics |
+| [`single-cell`](envs/single-cell.yaml) | 542 | Scanpy + Seurat (both ecosystems), anndata, leidenalg, igraph, umap, scikit-misc — single-cell transcriptomics |
 | [`bayes`](envs/bayes.yaml) | 149 | CmdStan + cmdstanpy + ArviZ — Bayesian inference / MCMC (compiles models at runtime) |
 | [`geoscience`](envs/geoscience.yaml) | 104 | ObsPy (seismology), MODFLOW 6 + FloPy (groundwater flow) |
 | [`cp2k`](envs/cp2k.yaml) | 114 | **deprecated** — CP2K now ships inside [`dft`](envs/dft.yaml); kept as a transition alias |
@@ -133,7 +133,7 @@ neither moves; comparing one against the other just looks like a mismatch when i
 | [`tomography`](envs/tomography.yaml) | 89 | ASTRA (CPU) + TomoPy, scikit-image, tifffile — CT reconstruction |
 | [`psi4`](envs/psi4.yaml) | 84 | Psi4 — correlated-wavefunction molecular quantum chemistry (HF, DFT, MP2, CC) |
 | [`nlp`](envs/nlp.yaml) | 91 | spaCy + the packaged `en_core_web_sm` pipeline — NLP, no model download |
-| [`gw`](envs/gw.yaml) | 238 | Bilby, LALSuite, PyCBC — gravitational-wave parameter estimation (python 3.13) |
+| [`gw`](envs/gw.yaml) | 235 | Bilby, LALSuite, PyCBC — gravitational-wave parameter estimation (python 3.13) |
 
 `dft`, `md`, `fem-cfd` and `cfd-fv` are the MPI-parallel envs, so their verification goes
 further than the others': the smoke tests run the same calculation serially and again under
