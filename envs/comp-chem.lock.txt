@@ -1,6 +1,6 @@
 # comp-chem — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/comp-chem.yaml   Built: 2026.12.28.180407   Builder: 901031d
-# lock-hash: 8c7e0c270d69   packages: 212
+# Source spec: envs/comp-chem.yaml   Built: 2027.01.02.144632   Builder: 74c3ae1
+# lock-hash: 5c8bda9781d7   packages: 212
 # Regenerate with: ./builder/build-env.sh comp-chem
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -142,7 +142,7 @@ ncurses 6.6
 netcdf4 1.7.5
 networkx 3.7
 numexpr 2.14.2
-numpy 2.5.5
+numpy 2.6.0
 ocl-icd 2.3.4
 ocl-icd-system 1.0.0
 openbabel 3.2.1

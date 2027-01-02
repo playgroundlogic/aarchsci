@@ -1,6 +1,6 @@
 # single-cell — resolved conda-forge package set (linux-aarch64)
-# Source spec: envs/single-cell.yaml   Built: 2026.12.31.153539   Builder: c8825f8
-# lock-hash: 226a77be93f4   packages: 541
+# Source spec: envs/single-cell.yaml   Built: 2027.01.02.144629   Builder: 74c3ae1
+# lock-hash: 97c42d488732   packages: 542
 # Regenerate with: ./builder/build-env.sh single-cell
 _openmp_mutex 4.5
 _python_abi3_support 1.0
@@ -292,7 +292,7 @@ pybind11-global 3.1.0
 pyct 0.6.0
 pydantic 2.14.4
 pydantic-core 2.50.5
-pydantic-settings 2.16.4
+pydantic-settings 2.17.0
 pydantic-zarr 0.10.0
 pygments 2.21.1
 pynndescent 0.8.2
@@ -397,6 +397,7 @@ r-pbapply 1.7_4
 r-pillar 1.11.1
 r-pkgconfig 2.0.3
 r-plotly 4.12.1
+r-pls 2.9_0
 r-plyr 1.8.9
 r-png 0.1_9
 r-polyclip 1.10_7
@@ -427,7 +428,7 @@ r-sass 0.5.0
 r-scales 1.4.0
 r-scattermore 1.2
 r-sctransform 0.4.3
-r-seurat 5.5.1
+r-seurat 6.0.1
 r-seuratobject 5.4.0
 r-shiny 1.14.0
 r-sitmo 2.0.2
